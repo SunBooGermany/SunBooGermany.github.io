@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Which outage scenarios are worth keeping?"
-title_ko: "어떤 고장 시나리오를 다음 반복에 남길까?"
+title: "Keeping the N costliest scenarios in Benders decomposition"
+title_ko: "비용 상위 N개를 기억하는 Benders 분해"
 date: 2026-11-30
 category: "stochastic-nonlinear-optimization"
 category_label: "Mathematical Optimization"
