@@ -24,7 +24,7 @@ has_korean_note: false
 
 I’m about two-thirds of the way through Yuval Noah Harari’s *Homo Deus*. When I started reading, I found myself wondering what draws people to religious faith. Somewhere along the way I began to ask myself what beliefs guide my own life.
 
-I remembered a passage from *Influence: The Psychology of Persuasion*, which I read some time ago. At an introductory talk on Transcendental Meditation, a professor pointed out contradictions in the presentation. Some people in the audience hurried to sign up. One attendee said they’d paid on the spot because they knew that if they went home and thought over the professor’s remarks, they probably wouldn’t sign up. Afraid of losing faith in the solution they thought they’d found, they acted before they had time to think. [martialdevelopment.com](https://www.martialdevelopment.com/comforts-of-mindless-consistency/?utm_source=chatgpt.com)
+I remembered a passage from *Influence: The Psychology of Persuasion*, which I read some time ago. At an introductory talk on Transcendental Meditation, a professor pointed out contradictions in the presentation. Some people in the audience hurried to sign up. One attendee said they’d paid on the spot because they knew that if they went home and thought over the professor’s remarks, they probably wouldn’t sign up. Afraid of losing faith in the solution they thought they’d found, they acted before they had time to think.
 
 That story has stayed with me. I can understand wanting to hold on to a promise you suspect no one can keep if it’s the only thing you have to count on. It must be harder still to let go when plenty of people around you believe the same thing and you’re used to doing things together. Along with the ideas and arguments come a sense of belonging and the hope that things might get better.
 
@@ -62,7 +62,7 @@ There are still considerable differences. Attitudes toward marriage, eating habi
 
 I’m thinking further ahead than ten or twenty years. If AI, financial technology, and biotechnology change the way we live, and human activity extends into space, the terms in which we understand ourselves might change too. It matters today what country someone comes from. If living beyond Earth ever becomes ordinary, I wonder how much weight that distinction will still carry.
 
-I had a similar thought about our bodies and our desires. I recently came across an account of how Mounjaro affects appetite. It made me wonder how much the ways we regulate our bodies and desires might change. [lilly.com](https://www.lilly.com/hcp/medical-information/answers/what-is-mounjaro-tirzepatide-and-how-does-its-mechanism-of-action-improve-glycemic-control-in-people-with-type-2-diabetes-110556?utm_source=chatgpt.com)
+I had a similar thought about our bodies and our desires. I recently came across an account of how Mounjaro affects appetite. It made me wonder how much the ways we regulate our bodies and desires might change.
 
 In science fiction, people use implants or take drugs to sharpen their concentration, calm their emotions, or briefly boost their physical abilities. Seeing a drug influence appetite made that kind of future feel less distant than it once did. If technology comes to play a greater part even in what I want or how I feel, I imagine my understanding of what it means to be human will change too.
 
@@ -78,7 +78,7 @@ I’ve needed that kind of comfort myself when I faced something I couldn’t re
 
 유발 하라리의 『호모 데우스』를 3분의 2 정도 읽었다. 읽으면서 처음에는 사람들이 왜 종교를 믿는지 생각했는데, 어느 순간부터 내가 무엇을 믿으며 살아가는지 돌아보게 됐다.
 
-예전에 읽었던 『설득의 심리학』의 한 대목이 떠올랐다. 초월명상 프로그램 설명회에서 한 교수가 발표 내용의 논리적 모순을 지적하자, 오히려 일부 참석자들이 서둘러 등록했다는 이야기다. 그중 한 사람은 집에 돌아가 교수의 말을 곱씹다 보면 결국 등록하지 않게 될 것 같아서 그 자리에서 돈을 냈다고 했다. 자신이 찾은 해결책을 더 이상 믿지 못하게 될까 봐, 생각할 시간을 갖기 전에 먼저 행동한 것이다. [martialdevelopment.com](https://www.martialdevelopment.com/comforts-of-mindless-consistency/?utm_source=chatgpt.com)
+예전에 읽었던 『설득의 심리학』의 한 대목이 떠올랐다. 초월명상 프로그램 설명회에서 한 교수가 발표 내용의 논리적 모순을 지적하자, 오히려 일부 참석자들이 서둘러 등록했다는 이야기다. 그중 한 사람은 집에 돌아가 교수의 말을 곱씹다 보면 결국 등록하지 않게 될 것 같아서 그 자리에서 돈을 냈다고 했다. 자신이 찾은 해결책을 더 이상 믿지 못하게 될까 봐, 생각할 시간을 갖기 전에 먼저 행동한 것이다.
 
 그 이야기가 꽤 오래 기억에 남았다. 머리로는 어떤 약속이 지켜지기 어렵다는 것을 알더라도, 그것밖에 기댈 곳이 없으면 사람은 그 약속을 붙잡고 싶어질 수 있겠다는 생각이 들었다. 많은 사람이 같은 것을 믿고, 함께 같은 행동을 하는 경험까지 더해지면 그 믿음을 놓는 일은 더욱 어려울 것 같다. 그 안에는 설명이나 주장뿐 아니라, 내가 어딘가에 속해 있다는 감각과 앞으로 나아질 수 있다는 기대도 들어 있기 때문이다.
 
@@ -116,7 +116,7 @@ I’ve needed that kind of comfort myself when I faced something I couldn’t re
 
 내가 떠올리는 것은 10년이나 20년 뒤보다 더 먼 미래다. 인공지능과 금융 기술, 바이오 기술이 삶의 방식을 바꾸고 인류의 활동 무대가 우주까지 넓어진다면, 우리가 자신을 이해하는 단위도 달라질 수 있을 것 같다. 지금은 어느 나라 사람인지가 중요하지만, 지구 밖에서 살아가는 일이 일상이 된 뒤에도 같은 구분이 지금만큼 크게 느껴질지는 잘 모르겠다.
 
-인간의 신체와 욕망에 대해서도 비슷한 생각을 했다. 최근 마운자로가 식욕에 영향을 준다는 이야기를 보면서, 우리가 자신의 몸과 욕망을 조절하는 방식이 앞으로 얼마나 달라질지 상상하게 됐다. [lilly.com](https://www.lilly.com/hcp/medical-information/answers/what-is-mounjaro-tirzepatide-and-how-does-its-mechanism-of-action-improve-glycemic-control-in-people-with-type-2-diabetes-110556?utm_source=chatgpt.com)
+인간의 신체와 욕망에 대해서도 비슷한 생각을 했다. 최근 마운자로가 식욕에 영향을 준다는 이야기를 보면서, 우리가 자신의 몸과 욕망을 조절하는 방식이 앞으로 얼마나 달라질지 상상하게 됐다.
 
 SF에서는 몸에 장치를 심거나 약물을 사용해 집중력을 높이고, 감정을 진정시키고, 신체 능력을 순간적으로 끌어올리는 장면이 나온다. 식욕에 영향을 주는 기술을 보니 그런 미래가 예전만큼 멀게 느껴지지는 않았다. 내가 무엇을 원하는지, 어떤 감정을 느끼는지까지 기술의 영향을 더 많이 받게 된다면, 인간을 바라보는 생각 역시 지금과는 달라질 것 같다.
 
