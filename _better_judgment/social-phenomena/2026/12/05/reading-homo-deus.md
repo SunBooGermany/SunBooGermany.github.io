@@ -64,7 +64,7 @@ I’m thinking further ahead than ten or twenty years. If AI, financial technolo
 
 I had a similar thought about our bodies and our desires. I recently came across an account of how Mounjaro affects appetite. It made me wonder how much the ways we regulate our bodies and desires might change. [lilly.com](https://www.lilly.com/hcp/medical-information/answers/what-is-mounjaro-tirzepatide-and-how-does-its-mechanism-of-action-improve-glycemic-control-in-people-with-type-2-diabetes-110556?utm_source=chatgpt.com)
 
-In science fiction, people use implants or take drugs to sharpen their concentration, calm their emotions, or briefly boost their physical abilities. I wouldn’t attribute any of those effects to Mounjaro. Still, seeing a drug influence appetite made that kind of future feel less distant than it once did. If technology comes to play a greater part even in what I want or how I feel, I imagine my understanding of what it means to be human will change too.
+In science fiction, people use implants or take drugs to sharpen their concentration, calm their emotions, or briefly boost their physical abilities. Seeing a drug influence appetite made that kind of future feel less distant than it once did. If technology comes to play a greater part even in what I want or how I feel, I imagine my understanding of what it means to be human will change too.
 
 It occurred to me that religion might change along with all this.
 
@@ -118,7 +118,7 @@ I’ve needed that kind of comfort myself when I faced something I couldn’t re
 
 인간의 신체와 욕망에 대해서도 비슷한 생각을 했다. 최근 마운자로가 식욕에 영향을 준다는 이야기를 보면서, 우리가 자신의 몸과 욕망을 조절하는 방식이 앞으로 얼마나 달라질지 상상하게 됐다. [lilly.com](https://www.lilly.com/hcp/medical-information/answers/what-is-mounjaro-tirzepatide-and-how-does-its-mechanism-of-action-improve-glycemic-control-in-people-with-type-2-diabetes-110556?utm_source=chatgpt.com)
 
-SF에서는 몸에 장치를 심거나 약물을 사용해 집중력을 높이고, 감정을 진정시키고, 신체 능력을 순간적으로 끌어올리는 장면이 나온다. 마운자로가 그런 기능을 한다는 뜻은 아니지만, 식욕에 영향을 주는 기술을 보니 그런 미래가 예전만큼 멀게 느껴지지는 않았다. 내가 무엇을 원하는지, 어떤 감정을 느끼는지까지 기술의 영향을 더 많이 받게 된다면, 인간을 바라보는 생각 역시 지금과는 달라질 것 같다.
+SF에서는 몸에 장치를 심거나 약물을 사용해 집중력을 높이고, 감정을 진정시키고, 신체 능력을 순간적으로 끌어올리는 장면이 나온다. 식욕에 영향을 주는 기술을 보니 그런 미래가 예전만큼 멀게 느껴지지는 않았다. 내가 무엇을 원하는지, 어떤 감정을 느끼는지까지 기술의 영향을 더 많이 받게 된다면, 인간을 바라보는 생각 역시 지금과는 달라질 것 같다.
 
 그런 변화 속에서 종교의 모습도 달라질 수 있겠다는 생각이 들었다.
 
