@@ -1,7 +1,7 @@
 ---
 layout: judgment-post
-title: "Could One AI Run the World?"
-title_ko: "AI 하나가 세상을 운영할 수 있을까"
+title: "When Finding the Way Changes Where We Go"
+title_ko: "길을 찾기 쉬워지면, 갈 곳도 달라진다"
 date: 2026-12-13
 category: global-affairs
 category_label: "Understanding Global Affairs"
@@ -16,8 +16,8 @@ tags:
   - "Palantir"
   - "decentralized decision-making"
   - "U.S.–China relations"
-excerpt: "I find it more plausible that companies and other groups will each have an AI that knows their circumstances."
-excerpt_ko: "그래서 내게 더 그럴듯한 미래는 회사와 집단마다 자기 사정을 잘 아는 AI를 두는 쪽이다."
+excerpt: "Why I Expect Liberalism to Prevail in the Age of AI"
+excerpt_ko: "AI 시대에도 내가 자유주의의 승리를 예상하는 이유"
 language: "en-ko"
 has_korean_note: false
 ---
