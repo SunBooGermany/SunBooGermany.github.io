@@ -8,7 +8,6 @@ category_label: "Mathematical Optimization"
 research_group: algorithmic_reviews
 research_category: stochastic-nonlinear-optimization
 research_category_label: "Mathematical Optimization"
-research_category_label_ko: "수학적 최적화"
 application_category: ""
 application_category_label: ""
 method_category: "stochastic-nonlinear-optimization"
