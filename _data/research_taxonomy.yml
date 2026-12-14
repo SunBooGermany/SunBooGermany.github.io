@@ -41,3 +41,8 @@ algorithmic_reviews:
     label_ko: 그래프 표현 기반 방법론
     description: Graph neural networks, graph-based optimization, graph-represented systems, network optimization, and structured decision models.
     description_ko: 그래프 신경망, 그래프 기반 최적화, 그래프 표현 시스템, 네트워크 최적화, 구조화된 의사결정 모델.
+  - slug: quantum-algorithms
+    label: Quantum Algorithms
+    label_ko: 양자 기반 알고리즘
+    description: How quantum machine learning and quantum optimization algorithms work and how to evaluate their performance.
+    description_ko: 양자 머신러닝과 양자 최적화 알고리즘의 작동 원리와 성능 평가 방법.

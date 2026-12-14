@@ -37,3 +37,8 @@
   group: algorithmic_reviews
   label: "Graph-Represented Methods"
   description: "Graph neural networks, graph-based optimization, graph-represented systems, network optimization, and structured decision models."
+
+- slug: quantum-algorithms
+  group: algorithmic_reviews
+  label: "Quantum Algorithms"
+  description: "How quantum machine learning and quantum optimization algorithms work and how to evaluate their performance."

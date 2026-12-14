@@ -23,6 +23,7 @@ TAXONOMY = {
         "stochastic-nonlinear-optimization": "Mathematical Optimization",
         "llm-probabilistic-approaches": "LLM & Probabilistic Approaches",
         "graph-represented-methods": "Graph-Represented Methods",
+        "quantum-algorithms": "Quantum Algorithms",
     },
 }
 

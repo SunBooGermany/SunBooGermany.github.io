@@ -51,6 +51,7 @@ Algorithmic Reviews:
 - `stochastic-nonlinear-optimization` (`Mathematical Optimization`)
 - `llm-probabilistic-approaches` (`LLM & Probabilistic Approaches`)
 - `graph-represented-methods` (`Graph-Represented Methods`)
+- `quantum-algorithms` (`Quantum Algorithms`)
 
 Legacy archive URLs remain available for older links:
 
@@ -179,7 +180,7 @@ Open `http://127.0.0.1:4000/` and verify:
 - three homepage cards appear: Profile & Credentials, Research Blog, Better Judgment Notes
 - mobile layout has no horizontal overflow
 - `/research-log/` shows Application Reviews and Algorithmic Reviews
-- all eight Research Blog category pages work
+- all Research Blog category pages listed in `_data/research_taxonomy.yml` work
 - legacy category URLs still work
 - `/better-judgment/` and Better Judgment category pages work
 - English/Korean language toggle shows the correct version on bilingual posts
