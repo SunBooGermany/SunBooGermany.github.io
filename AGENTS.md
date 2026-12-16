@@ -59,12 +59,14 @@ slides. The user established this project preference on 2026-10-09.
   "illustrative scenario" or "설명을 위한 개념 그림" below motivation artwork.
   Explain the teaching model's assumptions on the relevant technical pages;
   preserve technical accuracy and uncertainty.
-- Provide reading materials directly, not only a list of external links. Create
-  a self-contained bilingual `week-NN-reading.md` companion with explanations,
-  worked derivations, exercises with short answer checks, and verified primary
-  sources. Use the same page format and provide English/Korean PDFs. Link it
-  from the weekly note and its download actions. Cite third-party readings and
-  link to their official originals without copying or republishing long passages.
+- For every course and week, keep explanations, worked derivations, intermediate
+  calculations, and quiz solutions in the lecture slides. Add slides as needed
+  so students can follow the reasoning. Cite verified sources and link to the
+  originals without reproducing long passages.
+- Do not create separate reading companions for new lectures or revisions.
+  Omit new `week-NN-reading.md` files, reading PDFs, and reading download links.
+  Keep existing companions and their links available. Continue providing the
+  English and Korean lecture PDFs and any planned practice materials.
 - Preserve technical content, notation, units, results, references, and the
   complete English/Korean versions separated by `<!-- ko -->`.
 - Use the shared `course-note` layout and `assets/courses/lecture-notes.css`;
@@ -106,9 +108,8 @@ chosen, how its equations follow from the assumptions, and how the code
 implements the calculation. Include worked numerical substitutions and
 intermediate values, then interpret the result in physical units. Distinguish
 prediction accuracy, enforced physical relations, optimization correctness,
-and reference-process feasibility. Keep these explanations in both the slides
-and reading companions, in both languages and their downloadable PDFs. The
-user requested this extension on 2026-11-12.
+and reference-process feasibility. Keep these explanations in the English
+and Korean lecture slides and their downloadable PDFs.
 
 ## Research Blog Posts
 
