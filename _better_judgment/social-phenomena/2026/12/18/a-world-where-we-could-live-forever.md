@@ -17,27 +17,17 @@ tags:
   - "consciousness"
   - "virtual worlds"
   - "artificial intelligence"
-excerpt: "If we overcame aging, would we still think nothing of driving at 100 km/h on the highway?"
-excerpt_ko: "노화를 극복한 뒤에도 우리는 고속도로에서 시속 100km로 달리는 걸 당연하게 여길까?"
+excerpt: "What would it be like to spend 100 years in a simulation of a world where we’d overcome aging?"
+excerpt_ko: "노화를 극복한 세상을 가상으로 만들어 놓고 그 안에서 100년을 살아 보면 어떨까?"
 language: "en-ko"
 has_korean_note: false
 ---
 
 It occurred to me that if we ever overcame aging, we might come to look at traffic accidents quite differently.
 
-We take it for granted that we can drive at 100 km/h on the highway. We accept a certain risk of an accident to get where we’re going sooner. Then I wondered how much that choice has to do with knowing we’ll all die someday anyway.
+We take it for granted that we can drive at 100 km/h on the highway. But would we take the same risk if we could live forever unless we died in an accident?
 
-Suppose we developed a way to reverse aging so we could keep our bodies and brains young and healthy indefinitely. Let’s take that thought a little further and assume we could live forever unless we died in an accident.
-
-Would we still be willing to take the risks we take today every time we get in a car?
-
-If someone died in a car crash, it would be hard even to guess how much longer they might have lived had the crash never happened. Even if the odds of an accident stayed exactly the same, I think people would feel quite differently about taking that risk. That would naturally change how much risk we accept as a society, and I’d expect our laws and institutions to change considerably, too.
-
-I find it fascinating to imagine how much a single scientific discovery could change the way we approach life.
-
-Suppose the news broke that we’d overcome aging. If I went out on the highway the very next day, would people already be driving more slowly than they do now?
-
-I’m even more curious about that same highway a hundred years or so later. Imagine a generation growing up without ever losing anyone they know to old age. Once they’re adults, how many kilometers an hour would they drive?
+I think we’d be willing to spend far more as a society to prevent a single death in a traffic accident or an accident at work. If the amount we were willing to spend stayed about the same, though, perhaps we’ve been putting a price on a human life all along.
 
 What if I could build a virtual world like that and even control how fast time passed in it? I could have 100 years go by inside for every year that passed outside.
 
@@ -59,9 +49,7 @@ As AI advances, we may reach a point where we have plenty of electricity and com
 
 At that point, wouldn’t there be a strong incentive to build a virtual world where even the AI couldn’t predict what would happen, let it observe events as they unfolded, and have it learn from the data it gathered?
 
-Take the question I started with. I’d like to know how people would think about traffic accidents if they’d overcome aging. I could go through every traffic accident record we’ve ever kept and still find no observations of how people actually behave in such a world.
-
-I’d find it fascinating if we could build two worlds, one where people age and one where they don’t, and watch the choices people make in each. We might see patterns of social behavior that even the people who designed those worlds never anticipated. Whether we’d see the same things happen in our own world is a separate question we’d have to investigate.
+What if we built two worlds, for instance, one where people age and one where they don’t, and compared the choices people make when faced with the same circumstances? We might see patterns of social behavior that even the people who designed those worlds never anticipated. Whether we’d see the same things happen in our own world is a separate question we’d have to investigate.
 
 If we were going to build a virtual world to get new data anyway, I’d want to give the people living there as much freedom as possible to try things without running up against a shortage of resources. Perhaps we could set the laws of physics in that world so that people could generate as much electricity as they needed and make all the equipment they wanted for an experiment.
 
@@ -91,19 +79,9 @@ I think it’s both fun and essential to set predictions aside, ask myself what 
 
 인간이 노화를 극복하게 되면 교통사고를 대하는 사람들의 태도가 굉장히 달라질 것 같다는 생각이 들었다.
 
-지금 우리는 고속도로에서 시속 100km로 달리는 걸 꽤 당연하게 생각한다. 사고가 날 위험을 어느 정도 감수하면서도 목적지에 빨리 도착하는 편을 택한다. 그런데 문득 이런 판단을 내리는 데 어차피 인간은 언젠가 죽는다는 사실이 얼마나 영향을 미치고 있을지 궁금해졌다.
+지금 우리는 고속도로에서 시속 100km로 달리는 걸 꽤 당연하게 생각한다. 그런데 사고만 나지 않으면 영원히 살 수 있다고 해도 지금과 같은 위험을 감수할까?
 
-만약 노화를 되돌릴 수 있는 기술이 개발돼서 몸과 뇌를 젊고 건강한 상태로 계속 유지할 수 있다고 해 보자. 여기서 조금 더 나아가 사고만 나지 않으면 영원히 살 수 있다고 가정해 보자.
-
-그때도 우리는 지금과 같은 수준의 위험을 감수하면서 자동차를 타고 다닐까?
-
-교통사고로 한 사람이 목숨을 잃었을 때 그 사고만 아니었으면 그 사람이 얼마나 더 오래 살 수 있었을지 가늠조차 하기 어렵다. 사고가 날 확률이 지금과 똑같더라도 사람들이 그 위험을 받아들이는 태도는 상당히 달라질 것 같다. 그러면 자연스럽게 사회가 허용하는 위험의 수준도 달라지고 법과 제도도 많이 바뀔 거다.
-
-과학적인 발견 하나가 인간이 삶을 대하는 태도를 얼마나 크게 바꿔 놓을 수 있을지 상상하는 게 참 재밌다.
-
-그런데 노화를 극복했다는 소식이 전해진 바로 다음 날 고속도로에 나가 보면 차들이 지금보다 천천히 달리고 있을까?
-
-내가 더 궁금한 건 그로부터 100년쯤 지난 뒤의 고속도로다. 태어나서 지금까지 주변에 나이 들어 세상을 떠난 사람이 한 명도 없는 세대가 어른이 됐을 때, 그 사람들은 시속 몇 km로 차를 몰고 다닐까?
+나는 교통사고나 산업재해로 한 사람이 목숨을 잃는 걸 막기 위해 사회가 지금보다 훨씬 많은 비용을 감수할 것 같다. 그때도 기꺼이 쓸 수 있는 돈이 지금과 비슷하다면, 어쩌면 우리는 이미 사람의 목숨에 값을 매겨 놓고 살아왔는지도 모르겠다.
 
 그런 세상을 가상으로 만들어 놓고 시간이 흐르는 속도까지 조절할 수 있다면 어떨까. 바깥에서 1년이 흐르는 동안 그 안에서는 100년이 지나도록 하는 거다.
 
@@ -125,9 +103,7 @@ I think it’s both fun and essential to set predictions aside, ask myself what 
 
 그때는 인공지능 스스로도 어떤 결과가 나올지 모르는 가상 세계를 만들어 그 안에서 벌어지는 일들을 관찰하고, 거기서 얻은 데이터로 다시 학습하려는 강력한 동기가 생기지 않을까.
 
-가령 내가 이 글의 첫머리에서 궁금해했던 것만 해도 그렇다. 노화를 극복한 사람들이 교통사고를 대하는 태도가 어떻게 달라질지 궁금한데 지금까지 인류가 쌓아 놓은 교통사고 데이터를 아무리 들여다봐도 그런 세상에서 사람들이 실제로 어떻게 행동하는지 관찰한 기록은 없다.
-
-인간이 노화하는 세계와 노화하지 않는 세계를 각각 만들어 놓고 그 안에서 살아가는 사람들이 어떤 선택을 하는지 지켜볼 수 있다면 꽤 재밌을 것 같다. 가상 세계를 설계한 사람조차 예상하지 못했던 사회 현상이 나타날 수도 있다. 물론 그 안에서 벌어진 일이 우리가 사는 세계에서도 똑같이 일어날지는 별도로 확인해야 할 문제다.
+가령 인간이 노화하는 세계와 노화하지 않는 세계를 하나씩 만들어 놓고 같은 상황에서 사람들이 어떤 선택을 하는지 비교해 보면 어떨까. 가상 세계를 설계한 사람조차 예상하지 못했던 사회 현상이 나타날 수도 있다. 물론 그 안에서 벌어진 일이 우리가 사는 세계에서도 똑같이 일어날지는 별도로 확인해야 할 문제다.
 
 기왕에 새로운 데이터를 얻기 위해 가상 세계를 만든다면 그 안에 사는 사람들이 자원이 부족해서 무언가를 시도하지 못하는 일이 되도록 없었으면 좋겠다. 전기가 필요하면 얼마든지 전기를 생산할 수 있고, 실험을 하고 싶으면 필요한 만큼 장비를 만들어 쓸 수 있도록 세상의 물리 법칙을 정하는 것도 가능할지 모른다.
 
