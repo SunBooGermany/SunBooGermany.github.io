@@ -39,17 +39,17 @@ If the limits of our biological bodies, our brains included, made that too diffi
 
 If that were possible, I could live for 100 years in a virtual world while a single year passed outside. I’d actually have a full century to read books, learn new things, do research, travel, and spend time talking with people I met.
 
-Come to think of it, though, I’m not sure how much incentive someone who had already overcome aging and could live as long as they liked would have to speed up time like that.
+But if I’d already overcome aging and could live as long as I liked, would I really want to live a hundred years in a single year?
 
-I suspect the really difficult part might be coming back to my body after those 100 years. I could probably bring back my research notes and the books I’d read as files. But how would I get everything I’d come to understand from those books back into my biological brain, along with the intuitions and habits of thought I’d developed over a century of research? I might find myself back in my body having to study a paper I’d written in the virtual world.
+When I returned to my body after those 100 years, I could probably bring my research notes and the books I’d read back with me as files. But how would I get everything I’d come to understand from those books back into my biological brain, along with the intuitions and habits of thought I’d developed over a century of research? I might find myself back in my body having to study a paper I’d written in the virtual world.
 
-Even if people had little reason to speed up time for themselves, I think the incentives would be quite different when it came to training AI.
+For someone training an AI, the prospect of gathering a century’s worth of observations in a single year is pretty appealing.
 
 As AI advances, we may reach a point where we have plenty of electricity and computing hardware but are running short of data that could teach AI something new.
 
 At that point, wouldn’t there be a strong incentive to build a virtual world where even the AI couldn’t predict what would happen, let it observe events as they unfolded, and have it learn from the data it gathered?
 
-What if we built two worlds, for instance, one where people age and one where they don’t, and compared the choices people make when faced with the same circumstances? We might see patterns of social behavior that even the people who designed those worlds never anticipated. Whether we’d see the same things happen in our own world is a separate question we’d have to investigate.
+What if we built two worlds, for instance, one where people age and one where they don’t, and compared the choices people make when faced with the same circumstances? We might see patterns of social behavior that even the people who designed those worlds never anticipated.
 
 If we were going to build a virtual world to get new data anyway, I’d want to give the people living there as much freedom as possible to try things without running up against a shortage of resources. Perhaps we could set the laws of physics in that world so that people could generate as much electricity as they needed and make all the equipment they wanted for an experiment.
 
@@ -57,11 +57,9 @@ Given that freedom, wouldn’t the people and AIs living there want to build new
 
 Here I am building a virtual world because I’m curious about how the people in it would live, and they’re building another one to satisfy their own curiosity. The same thing could happen again inside that world.
 
-There’s one thing that bothers me, though.
+But no matter how many power plants we built in a virtual world, the electricity they generated couldn’t run the computer in the outermost world. The physical hardware out there would still have to do all the computation involved every time someone in the innermost world ran a new experiment or had a thought.
 
-I could let people build as many power plants as they liked in a virtual world, but the electricity those plants generated couldn’t power the physical computer running the whole simulation. The hardware in the outermost world would still have to do all the computation involved every time someone in the innermost world ran a new experiment or had a thought.
-
-We built the first virtual world because we had plenty of computing power and too little data. Once countless other worlds sprang up inside it and started generating enormous amounts of data, getting enough electricity and computing hardware could become the bottleneck again. If we solved that problem, we might find ourselves short of useful data once more. Or by then the bottleneck might be something else entirely, something we haven’t even thought of yet.
+We built the first virtual world because we had plenty of computing power and too little data. Once countless other worlds sprang up inside it and started generating enormous amounts of data, getting enough electricity and computing hardware could become the bottleneck again. If we solved that problem, we might find ourselves short of useful data once more.
 
 As I followed that train of thought, the idea of building one virtual world inside another came to seem quite natural.
 
@@ -93,17 +91,17 @@ I think it’s both fun and essential to set predictions aside, ask myself what 
 
 그게 가능해진다면 바깥에서 1년이 흐르는 동안 나는 가상 세계에서 100년을 살 수도 있다. 책을 읽고, 새로운 걸 배우고, 연구를 하고, 여행을 다니고, 누군가와 만나서 이야기를 나누며 보내는 시간이 실제로 100년이나 주어진다.
 
-물론 생각해 보니 이미 노화를 극복해서 얼마든지 오래 살 수 있는 사람에게 굳이 시간까지 그렇게 빨리 돌려 가며 살아야 할 유인이 얼마나 있을지는 모르겠다.
+그런데 노화를 극복해서 얼마든지 오래 살 수 있다면 나는 굳이 1년 안에 100년을 살고 싶을까?
 
-오히려 그렇게 100년을 살고 나서 다시 내 몸으로 돌아오는 일이 굉장히 어려울 수도 있겠다는 생각이 든다. 그동안 내가 작성한 연구 노트와 읽었던 책들은 파일로 가지고 나올 수 있을 거다. 그런데 그 책들을 읽으면서 내가 이해한 것들, 100년 동안 연구하면서 자연스럽게 생긴 직관이나 사고방식까지 어떻게 내 생물학적인 뇌에 다시 옮겨 놓을 수 있을까. 가상 세계에서 내가 쓴 논문을 내 몸으로 돌아와서 다시 공부해야 하는 상황이 벌어질 수도 있겠다.
+그렇게 100년을 살고 내 몸으로 돌아올 때 그동안 쓴 연구 노트와 읽은 책은 파일로 가져올 수 있을 거다. 그런데 그 책들을 읽으면서 내가 이해한 것들, 100년 동안 연구하면서 자연스럽게 생긴 직관이나 사고방식까지 어떻게 내 생물학적인 뇌에 다시 옮겨 놓을 수 있을까. 가상 세계에서 내가 쓴 논문을 내 몸으로 돌아와서 다시 공부해야 하는 상황이 벌어질 수도 있겠다.
 
-그런데 인간에게 시간을 가속할 유인이 크지 않더라도 인공지능을 학습시키는 입장에서는 얘기가 달라질 것 같다.
+인공지능을 학습시키는 입장에서는 100년 치 관찰 기록을 1년 만에 얻을 수 있다는 게 꽤 매력적이다.
 
 인공지능이 발전하다 보면 언젠가는 전기도 충분하고 연산 장비도 충분한데 정작 인공지능이 새롭게 학습할 만한 데이터가 부족해지는 시점이 올 수도 있다.
 
 그때는 인공지능 스스로도 어떤 결과가 나올지 모르는 가상 세계를 만들어 그 안에서 벌어지는 일들을 관찰하고, 거기서 얻은 데이터로 다시 학습하려는 강력한 동기가 생기지 않을까.
 
-가령 인간이 노화하는 세계와 노화하지 않는 세계를 하나씩 만들어 놓고 같은 상황에서 사람들이 어떤 선택을 하는지 비교해 보면 어떨까. 가상 세계를 설계한 사람조차 예상하지 못했던 사회 현상이 나타날 수도 있다. 물론 그 안에서 벌어진 일이 우리가 사는 세계에서도 똑같이 일어날지는 별도로 확인해야 할 문제다.
+가령 인간이 노화하는 세계와 노화하지 않는 세계를 하나씩 만들어 놓고 같은 상황에서 사람들이 어떤 선택을 하는지 비교해 보면 어떨까. 가상 세계를 설계한 사람조차 예상하지 못했던 사회 현상이 나타날 수도 있다.
 
 기왕에 새로운 데이터를 얻기 위해 가상 세계를 만든다면 그 안에 사는 사람들이 자원이 부족해서 무언가를 시도하지 못하는 일이 되도록 없었으면 좋겠다. 전기가 필요하면 얼마든지 전기를 생산할 수 있고, 실험을 하고 싶으면 필요한 만큼 장비를 만들어 쓸 수 있도록 세상의 물리 법칙을 정하는 것도 가능할지 모른다.
 
@@ -111,11 +109,9 @@ I think it’s both fun and essential to set predictions aside, ask myself what 
 
 나는 그 사람들이 어떻게 살아가는지 궁금해서 가상 세계를 하나 만들었는데, 그 안에 사는 사람들은 자기들이 궁금한 걸 알아내려고 또 다른 가상 세계를 만드는 거다. 그 세계 안에서도 같은 일이 반복될 수 있다.
 
-그런데 여기서 한 가지 걸리는 게 있다.
+그런데 가상 세계에 발전소를 아무리 많이 지어도 거기서 생산한 전기로 가장 바깥에 있는 컴퓨터를 돌릴 수는 없다. 가장 안쪽의 세계에서 누군가가 새로운 실험을 하고 무언가를 생각하는 데 필요한 연산까지 결국 바깥 세계의 물리적인 장비가 감당해야 한다.
 
-가상 세계 안에서는 발전소를 얼마든지 지을 수 있도록 설정하더라도 그 발전소에서 생산한 전기로 가장 바깥에 있는 물리적인 컴퓨터를 돌릴 수는 없다. 가장 안쪽의 세계에서 누군가가 새로운 실험을 하고 무언가를 생각하는 데 필요한 연산까지 결국 바깥 세계의 물리적인 장비가 감당해야 한다.
-
-처음에는 연산 자원이 충분한데 데이터가 부족해서 가상 세계를 만들었다. 그러다 그 안에서 수많은 세계가 새로 생겨나고 엄청난 양의 데이터를 만들어 내기 시작하면 어느 순간부터는 다시 전기와 연산 장비를 확보하는 일이 병목이 될 수 있다. 그 문제를 해결하고 나면 또다시 유의미한 데이터가 부족해질 수도 있고, 그때쯤에는 지금 우리가 생각하지 못한 전혀 다른 무언가가 병목이 돼 있을 수도 있겠다.
+처음에는 연산 자원이 충분한데 데이터가 부족해서 가상 세계를 만들었다. 그러다 그 안에서 수많은 세계가 새로 생겨나고 엄청난 양의 데이터를 만들어 내기 시작하면 어느 순간부터는 다시 전기와 연산 장비를 확보하는 일이 병목이 될 수 있다. 그 문제를 해결하고 나면 또다시 유의미한 데이터가 부족해질 수도 있다.
 
 이런 식으로 상상하다 보니 가상 세계 안에 또 다른 가상 세계를 만드는 일이 꽤 자연스럽게 느껴졌다.
 
