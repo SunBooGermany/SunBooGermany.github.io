@@ -35,15 +35,13 @@ If someone died in a car crash, it would be hard even to guess how much longer t
 
 I find it fascinating to imagine how much a single scientific discovery could change the way we approach life.
 
-Then I thought of a pretty compelling reason why people might want to build a virtual world and go live in it.
+Suppose the news broke that we’d overcome aging. If I went out on the highway the very next day, would people already be driving more slowly than they do now?
 
-Suppose we could someday save a person’s consciousness on a computer and restore it. If I woke up inside the computer, felt just as alive as I do now, and could pick up where I left off with a problem I’d been thinking about yesterday, how much reason would I have to go about my day in a physical body?
+I’m even more curious about that same highway a hundred years or so later. Imagine a generation growing up without ever losing anyone they know to old age. Once they’re adults, how many kilometers an hour would they drive?
 
-In the physical world, I can have an accident no matter how careful I am. In a virtual world, though, there’s no reason to design things so that getting hit by a car would erase someone’s consciousness forever. It might even be possible to restore them to the state they were in just before the accident.
+What if I could build a virtual world like that and even control how fast time passed in it? I could have 100 years go by inside for every year that passed outside.
 
-It might come to feel far more natural to leave our bodies somewhere safe and log in to a virtual world to meet people and do things together, much as we log in to a server to play a game today.
-
-What if we could also control how fast time passed in that world?
+Then it struck me that watching what happens in that world over 100 years is quite a different matter from going in and living those 100 years myself.
 
 If I stayed in my present body and connected to a computer running a virtual world at 100 times normal speed, I doubt I’d catch a single word anyone said in there. To live through 100 days inside while one day passed outside, my brain would have to do 100 days’ worth of thinking in a day.
 
@@ -83,7 +81,7 @@ Could our own world be one of a number of simulations someone set up to explore 
 
 I started out wondering how the world might change if we overcame aging. Somewhere along the way, I found myself thinking about which technologies I’d want to develop based on the kind of world I wanted to live in.
 
-I thought about transferring my consciousness to a computer because I didn’t want my life cut short by a senseless accident. I wanted to experience more in the time I had, so I started wondering how we might get past the limits of human biology. I was so curious about things we’d have almost no way of observing in our own world that I even began to imagine building a whole new one.
+I wondered what the world would look like 100 years after we overcame aging, so I thought of simulating it. Once I realized I’d like to go in and live those 100 years myself, I began to wonder how I might transfer my consciousness to a computer. Come to think of it, whenever we’re curious about something we’d have almost no way of observing in our own world, we might be able to build a new world just to see what happens.
 
 Advances in science and technology change how we live and how we organize our societies. At the same time, the future we dream of will influence which technologies we spend our time and resources developing and which institutions we build. Those technologies and institutions, in turn, will shape the values and behavior of the people who live with them.
 
@@ -103,15 +101,13 @@ I think it’s both fun and essential to set predictions aside, ask myself what 
 
 과학적인 발견 하나가 인간이 삶을 대하는 태도를 얼마나 크게 바꿔 놓을 수 있을지 상상하는 게 참 재밌다.
 
-그러다 문득 사람들이 가상 세계를 만들어 그 안에 들어가 살고 싶어 할 만한 꽤 강력한 동기가 하나 떠올랐다.
+그런데 노화를 극복했다는 소식이 전해진 바로 다음 날 고속도로에 나가 보면 차들이 지금보다 천천히 달리고 있을까?
 
-언젠가 인간의 의식을 컴퓨터에 저장하고 복원할 수 있게 된다고 하자. 컴퓨터 안에서 눈을 뜬 나도 지금의 나와 마찬가지로 내가 여전히 살아 있다고 느끼고, 어제 하던 고민을 이어서 할 수 있다면 굳이 물리적인 몸을 가지고 활동해야 할 이유가 얼마나 있을까?
+내가 더 궁금한 건 그로부터 100년쯤 지난 뒤의 고속도로다. 태어나서 지금까지 주변에 나이 들어 세상을 떠난 사람이 한 명도 없는 세대가 어른이 됐을 때, 그 사람들은 시속 몇 km로 차를 몰고 다닐까?
 
-물리적인 세계에서는 내가 아무리 조심하더라도 사고가 날 수 있다. 반면에 가상 세계에서는 적어도 자동차에 치였다는 이유로 그 사람의 의식이 영영 사라지도록 세상을 설계할 이유가 없다. 사고가 나기 전의 상태로 복원하는 것도 가능할지 모른다.
+그런 세상을 가상으로 만들어 놓고 시간이 흐르는 속도까지 조절할 수 있다면 어떨까. 바깥에서 1년이 흐르는 동안 그 안에서는 100년이 지나도록 하는 거다.
 
-지금 우리가 게임을 하려고 서버에 접속하듯이, 물리적인 몸은 안전한 곳에 두고 사람들과 만나거나 무언가를 함께 하기 위해 가상 세계에 접속하는 게 훨씬 자연스러운 일상이 될 수도 있겠다.
-
-여기에 가상 세계 안에서 흘러가는 시간의 속도까지 조절할 수 있다면 어떨까.
+그러다 보니 그 세계에서 100년 동안 무슨 일이 벌어지는지 지켜보는 것과 내가 직접 거기 들어가서 100년을 살아 보는 건 꽤 다른 문제라는 생각이 들었다.
 
 내가 지금의 몸으로 컴퓨터에 접속한 채 가상 세계의 시간을 100배 빠르게 돌려 봐야 그 안에서 사람들이 하는 말 한마디도 제대로 알아듣기 어려울 거다. 바깥에서 하루가 흐르는 동안 내가 그 안에서 100일을 살려면 내 뇌가 하루 동안 100일 치의 생각을 할 수 있어야 한다.
 
@@ -151,7 +147,7 @@ I think it’s both fun and essential to set predictions aside, ask myself what 
 
 처음에는 인간이 노화를 극복하면 세상이 어떻게 바뀔지 궁금해서 시작한 생각이었다. 그런데 상상을 이어 가다 보니 어느 순간부터 내가 어떤 세상에서 살고 싶은지에 따라 어떤 기술을 개발하고 싶은지를 생각하고 있었다.
 
-사고로 허무하게 삶을 마감하고 싶지 않아서 의식을 컴퓨터로 옮기는 기술을 생각했고, 주어진 시간 동안 더 많은 경험을 하고 싶어서 인간의 생물학적인 한계를 벗어나는 방법을 생각했다. 우리가 사는 세계에서는 도저히 관찰하기 어려운 현상이 궁금해서 아예 새로운 세계를 만들어 보는 데까지 생각이 미쳤다.
+노화를 극복한 지 100년이 지난 세상이 궁금해서 그런 세상을 가상으로 만들어 볼 생각을 했다. 기왕이면 나도 거기 들어가서 100년을 살아 보고 싶다는 생각이 들자 내 의식을 컴퓨터로 옮길 방법까지 고민하게 됐다. 그러고 보면 우리가 사는 세계에서는 도저히 관찰하기 어려운 현상이 궁금할 때마다 이런 식으로 새로운 세계를 하나씩 만들어 볼 수도 있겠다.
 
 과학과 기술이 발전하면서 인간이 살아가는 방식과 사회의 제도가 달라진다. 동시에 인간이 어떤 미래를 꿈꾸느냐에 따라 우리가 시간과 자원을 들여 발전시키는 기술도, 만들어 가는 제도도 달라질 거다. 그렇게 만들어진 기술과 제도는 또 그 안에서 살아가는 사람들의 가치관과 행동에 영향을 미치고.
 
