@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "How can backpropagation give the wrong gradient sign at zero residual?"
-title_ko: "잔차가 0인데 왜 역전파로 구한 기울기의 부호가 틀릴까?"
+title: "Physics-Informed Neural Operators as Surrogates for Optimal Control"
+title_ko: "최적제어를 위한 서로게이트 모델로서의 Physics-Informed Neural Operators"
 date: 2026-12-18
 category: stochastic-nonlinear-optimization
 category_label: "Mathematical Optimization"
@@ -25,8 +25,8 @@ tags:
   - "adjoint methods"
   - "residual-based error bounds"
   - "surrogate optimization"
-excerpt: "A residual can change rapidly even where a neural operator predicts the state exactly. Which error does one adjoint solve remove in optimal control?"
-excerpt_ko: "신경 연산자가 상태를 정확히 예측한 점에서도 잔차의 기울기는 클 수 있다. 최적제어에서 수반방정식을 한 번 풀면 어떤 오차가 사라지는지 계산해 본다."
+excerpt: "Adjoint-Corrected Gradients use a single linear adjoint solve at the state predicted by the neural operator. We examine why this correction removes the residual sensitivity term from the gradient error bound."
+excerpt_ko: "신경 연산자가 예측한 상태에서 선형 수반방정식을 한 번 풀어 기울기를 보정하는 Adjoint-Corrected Gradients를 다룬다. 이 방법이 기울기 오차 상한에서 잔차 민감도 항을 제거하는 원리를 살펴본다."
 language: "en-ko"
 has_korean_note: false
 ---
