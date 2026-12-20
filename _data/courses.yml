@@ -224,8 +224,8 @@
   level_ko: "입문 · 컴퓨터공학 비전공자 대상"
   duration: "8 weeks"
   duration_ko: "8주"
-  availability: "Weeks 1–3 available"
-  availability_ko: "1~3주차 공개"
+  availability: "Weeks 1–4 available"
+  availability_ko: "1~4주차 공개"
   question: "Why did a total change after joining two tables? Which equipment has no readings, and what counts as its latest record? Write queries whose output can be checked against the original question."
   question_ko: "두 테이블을 JOIN한 뒤 합계가 왜 달라졌을까요? 측정 기록이 없는 설비는 무엇이며, 최신 기록은 어떤 기준으로 정할까요? 질문의 뜻과 조회 결과가 일치하는 SQL을 작성합니다."
   prerequisites: "Familiarity with spreadsheet rows and columns. Prior programming, database, and algorithms courses are not required. Small Python examples are introduced when connecting queries to an application."
@@ -234,8 +234,8 @@
   learning_method_ko: "강의자료의 예제 문제와 풀이를 따라 공부합니다. 기대하는 결과를 먼저 정하고 SQL을 직접 작성한 뒤 중간 결과와 손으로 확인한 행·합계를 대조합니다."
   companion_id: "practical-algorithms"
   materials_ready: true
-  release_summary: "Start with basic queries in Week 1 and grouped reports in Week 2. In Week 3, join orders, items and refunds and check each customer’s sales. Each week includes worked examples and a SQLite database."
-  release_summary_ko: "1주차에는 기본 조회를, 2주차에는 그룹별 집계를 익힙니다. 3주차에는 주문과 품목, 환불 내역을 연결해 고객별 매출을 검산합니다. 각 주차에 예제 풀이와 SQLite 실습 데이터가 있습니다."
+  release_summary: "Weeks 1–3 cover basic queries, aggregation and joins. In Week 4, use subqueries and CTEs to find missing records and compare each customer’s net revenue with the average. Each week includes worked examples and a SQLite database."
+  release_summary_ko: "1~3주차에는 기본 조회, 그룹별 집계, JOIN을 익힙니다. 4주차에는 서브쿼리와 CTE로 누락된 기록을 찾고 고객별 순매출을 평균과 비교합니다. 각 주차에 예제 풀이와 SQLite 실습 데이터가 있습니다."
   weeks:
     - number: 1
       title: "Tables, grain, and basic queries"
@@ -282,6 +282,11 @@
     - number: 4
       title: "Subqueries, CTEs, and existence checks"
       title_ko: "서브쿼리·CTE·존재 여부 확인"
+      url: "/courses/practical-sql/week-04/"
+      practice_url: "/courses/practical-sql/week-04-practice/"
+      bundle_url: "/assets/courses/practical-sql/week-04-materials.zip"
+      pdf_en: "/assets/courses/practical-sql/week-04-en.pdf"
+      pdf_ko: "/assets/courses/practical-sql/week-04-ko.pdf"
       topics: "Subqueries, WITH, EXISTS/NOT EXISTS, staged aggregation, and composite conditions."
       topics_ko: "서브쿼리·WITH·EXISTS·NOT EXISTS, 단계별 집계와 복합 조건."
       deliverable: "A multi-stage query with the grain, key, and expected rows written for every CTE."
