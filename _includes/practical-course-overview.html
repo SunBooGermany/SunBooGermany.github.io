@@ -20,8 +20,10 @@
 </section>
 <section class="course-weeks" aria-labelledby="weekly-plan">
   <h2 id="weekly-plan"><span data-lang-panel="en">Eight-week plan</span><span data-lang-panel="ko" hidden>8주 학습 계획</span></h2>
-  {% if course.materials_ready %}
+  {% if course.materials_ready and course.id == 'practical-algorithms' %}
   <p><span data-lang-panel="en">{{ course.release_summary }} Use the <a href="{{ '/courses/practical-algorithms/reference/' | relative_url }}">Week 1 reference sheets</a> and <a href="{{ '/courses/practical-algorithms/instructor/' | relative_url }}">instructor guide</a> alongside the exercises.</span><span data-lang-panel="ko" hidden>{{ course.release_summary_ko }} <a href="{{ '/courses/practical-algorithms/reference/' | relative_url }}">1주차 참고표</a>와 <a href="{{ '/courses/practical-algorithms/instructor/' | relative_url }}">교사용 진행안</a>을 실습과 함께 사용합니다.</span></p>
+  {% elsif course.materials_ready %}
+  <p><span data-lang-panel="en">{{ course.release_summary }}</span><span data-lang-panel="ko" hidden>{{ course.release_summary_ko }}</span></p>
   {% else %}
   <p><span data-lang-panel="en">The syllabus is available. Weekly lecture slides will include worked examples. Practice files are also planned.</span><span data-lang-panel="ko" hidden>현재 강의계획서를 제공합니다. 주차별 강의 슬라이드에 예제와 풀이를 담고 실습 파일도 제공할 예정입니다.</span></p>
   {% endif %}

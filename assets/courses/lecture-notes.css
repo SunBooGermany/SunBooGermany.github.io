@@ -44,6 +44,9 @@ body:has(.course-lecture) { background: #f0f0ee; }
 .course-lecture .lecture-page .lecture-columns figure { margin-top: 0; }
 .course-lecture .lecture-page .lecture-columns figure img { max-height: 39cqw; }
 .course-lecture .lecture-page-footer { flex: none; display: flex; justify-content: space-between; gap: 16px; padding-top: 1.5cqw; color: #555; font-size: 1.3cqw; line-height: 1.25; }
+.course-lecture .language-sql pre { font-family: Consolas, monospace; font-size: 1.7cqw; }
+.course-lecture .language-sql code { font: inherit; }
+.course-lecture .language-sql .k { font-weight: bold; }
 @media (max-width: 760px) {
   .course-lecture .lecture-page { height: auto; min-height: 420px; padding: 28px 22px 20px; margin-bottom: 24px; font-size: 18px; line-height: 1.55; }
   .course-lecture .lecture-page h2 { margin-bottom: 24px; font-size: 27px; }
@@ -58,6 +61,7 @@ body:has(.course-lecture) { background: #f0f0ee; }
   .course-lecture .lecture-page figure img, .course-lecture .lecture-page figure.tall-figure img { max-height: none; }
   .course-lecture .lecture-page figcaption { font-size: 14px; margin-top: 8px; }
   .course-lecture .lecture-page pre { font-size: 13px; padding: 12px; margin: 18px 0; }
+  .course-lecture .language-sql pre { white-space: pre-wrap; }
   .course-lecture .lecture-page .lecture-columns { display: block; }
   .course-lecture .lecture-page-footer { font-size: 12px; padding-top: 24px; flex-wrap: wrap; }
 }
@@ -69,5 +73,6 @@ body:has(.course-lecture) { background: #f0f0ee; }
   .course-lecture .lecture-page { width: 280mm; height: 210mm; margin: 0; border: 0; box-shadow: none; break-inside: avoid; break-after: page; }
   .course-lecture .lecture-page:last-child { break-after: auto; }
   .course-lecture .lecture-page .table-scroll, .course-lecture .lecture-page math[display="block"] { overflow: visible; }
+  .course-lecture .lecture-pages:has(.language-sql) :is(th, td) { font-size: inherit; }
   .course-lecture .lecture-page a { color: #163e71; }
 }
