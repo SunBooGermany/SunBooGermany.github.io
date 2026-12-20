@@ -8,6 +8,9 @@
     <a class="button primary" href="{{ course.syllabus_url | relative_url }}"><span data-lang-panel="en">Eight-week syllabus</span><span data-lang-panel="ko" hidden>8주 강의계획서</span></a>
     <a class="button secondary" href="{{ '/courses/' | relative_url }}"><span data-lang-panel="en">All courses</span><span data-lang-panel="ko" hidden>전체 강의</span></a>
     {% if course.bundle_url %}<a class="button secondary" href="{{ course.bundle_url | relative_url }}" download><span data-lang-panel="en">Week 1 materials</span><span data-lang-panel="ko" hidden>1주차 자료 내려받기</span></a>{% endif %}
+    {% for week in course.weeks %}
+      {% if week.bundle_url %}<a class="button secondary" href="{{ week.bundle_url | relative_url }}" download><span data-lang-panel="en">Week {{ week.number }} materials</span><span data-lang-panel="ko" hidden>{{ week.number }}주차 자료 내려받기</span></a>{% endif %}
+    {% endfor %}
   </div>
 </section>
 <section class="course-summary">
