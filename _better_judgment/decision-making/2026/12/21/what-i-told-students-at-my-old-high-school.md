@@ -31,6 +31,10 @@ Maybe when I’m their age I’ll understand what they meant by it. But if it’
 
 Today I wanted to tell the students something they might take a little comfort in. I had a really hard time in high school, too. I can only speak for the ten years since I graduated, but I’ve had a lot more fun than I did in high school, and I’ve been much happier. I figured the photos might make me a little more convincing.
 
+And who’s to say I won’t be even happier over the next ten years than I’ve been over the last ten? I still don’t know which years of my life will turn out to be the best.
+
+As I wrapped up my talk, I told the students I hoped they’d let themselves dream as big as they liked about the future they wanted. I believe each of us is perfectly capable of building the future we dream of.
+
 One student told me their grades weren’t very good. At this rate, they were afraid they wouldn’t get into the university they wanted to attend. They asked me if maybe they didn’t have a talent for research and whether they should still pursue their dream of becoming a researcher.
 
 In high school, I felt that how smart you were had a lot to do with the grades you got. Of course it helps to be smart. But once I’d done some research and worked in industry, I found I didn’t have to be exceptionally bright to do something useful for society.
@@ -52,6 +56,10 @@ Come to think of it, maybe I should have at least asked their name.
 나도 그분들 나이가 되면 무슨 마음으로 그런 말씀을 하셨는지 이해할지 모르겠다. 그런데 지금도 이렇게 힘든데 이게 좋을 때라니, 앞으로는 도대체 얼마나 더 힘들다는 건가. 내게는 가끔 저주에 가깝게 들렸다.
 
 오늘은 후배들에게 좀 위로가 되는 얘기를 해주고 싶었다. 나도 과학고 다닐 때 참 힘들었다. 그런데 적어도 내가 졸업하고 살아본 10년 동안은 과학고 때보다 훨씬 재미있는 일이 많았고, 나는 훨씬 행복했다. 사진까지 보여준 건 내 말에 좀 신빙성을 더하고 싶어서였다.
+
+그런데 또 앞으로 10년은 지금까지의 10년보다 훨씬 더 행복할 수도 있지 않나. 내 인생에서 언제가 제일 좋을지는 나도 아직 모른다.
+
+강연을 마치면서 후배들에게 좋은 미래를 마음껏 꿈꿨으면 좋겠다는 얘기를 했다. 나는 우리가 각자 꿈꾸는 미래를 스스로 만들어갈 능력이 충분히 있다고 믿는다.
 
 한 후배가 성적이 잘 안 나온다고 했다. 이러다 원하는 대학에 못 갈 것 같은데, 자기가 연구에 재능이 없는 건 아닌지, 그래도 연구자가 되겠다는 꿈을 계속 좇는 게 맞는지 물었다.
 
