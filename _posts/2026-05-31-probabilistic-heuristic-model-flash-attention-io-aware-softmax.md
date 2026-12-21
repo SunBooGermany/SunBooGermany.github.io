@@ -3,11 +3,11 @@ layout: post
 title: "FlashAttention: Exact Attention as an IO-Aware Streaming Computation"
 title_ko: "FlashAttention: IO 인식 스트리밍 계산으로서의 정확한 어텐션"
 date: 2026-05-31
-category: probabilistic-heuristic-model
-category_label: "Probabilistic Heuristics & Bayesian Search"
+category: llm-probabilistic-approaches
+category_label: "LLM & Probabilistic Approaches"
 research_group: algorithmic_reviews
-research_category: probabilistic-heuristic-model
-research_category_label: "Probabilistic Heuristics & Bayesian Search"
+research_category: llm-probabilistic-approaches
+research_category_label: "LLM & Probabilistic Approaches"
 application_category: ""
 application_category_label: ""
 method_category: llm-probabilistic-approaches
