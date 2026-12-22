@@ -5,16 +5,16 @@ title_ko: "CMDP를 위한 Lyapunov 기반 안전 정책 개선"
 date: 2026-05-26
 category: safe-constrained-rl
 category_label: "Safe & Constrained RL"
-category_label_ko: "안전 및 제약 강화학습"
+category_label_ko: "Safe & Constrained RL"
 research_group: algorithmic_reviews
 research_category: safe-constrained-rl
 research_category_label: "Safe & Constrained RL"
-research_category_label_ko: "안전 및 제약 강화학습"
+research_category_label_ko: "Safe & Constrained RL"
 application_category: ""
 application_category_label: ""
 method_category: safe-constrained-rl
 method_category_label: "Safe & Constrained RL"
-method_category_label_ko: "안전 및 제약 강화학습"
+method_category_label_ko: "Safe & Constrained RL"
 paper_title: "A lyapunov-based approach to safe reinforcement learning"
 paper_title_ko: "안전 강화학습을 위한 Lyapunov 기반 접근"
 authors: "Chow Y, Nachum O, Duenez-Guzman E, Ghavamzadeh M"

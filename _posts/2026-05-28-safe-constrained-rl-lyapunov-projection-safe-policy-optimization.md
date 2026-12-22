@@ -5,16 +5,16 @@ title_ko: "연속 행동 안전 강화학습을 위한 Lyapunov 투영"
 date: 2026-05-28
 category: safe-constrained-rl
 category_label: "Safe & Constrained RL"
-category_label_ko: "안전 및 제약 강화학습"
+category_label_ko: "Safe & Constrained RL"
 research_group: algorithmic_reviews
 research_category: safe-constrained-rl
 research_category_label: "Safe & Constrained RL"
-research_category_label_ko: "안전 및 제약 강화학습"
+research_category_label_ko: "Safe & Constrained RL"
 application_category: ""
 application_category_label: ""
 method_category: safe-constrained-rl
 method_category_label: "Safe & Constrained RL"
-method_category_label_ko: "안전 및 제약 강화학습"
+method_category_label_ko: "Safe & Constrained RL"
 paper_title: "Lyapunov-based Safe Policy Optimization for Continuous Control"
 paper_title_ko: "연속 제어를 위한 Lyapunov 기반 안전 정책 최적화"
 authors: "Yinlam Chow, Ofir Nachum, Aleksandra Faust, Edgar Duenez-Guzman, Mohammad Ghavamzadeh"
