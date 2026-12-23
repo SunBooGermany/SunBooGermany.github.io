@@ -1,12 +1,27 @@
 ---
 layout: default
-title: "Chemical Engineering Courses"
-description: "Courses by Sunwoo Kim on process modeling and optimization, with practical algorithms and SQL for non-CS learners."
+title: "Teaching Across Disciplines"
+description: "Courses and teaching materials connecting chemical engineering and energy systems with mathematical optimization, computer science, and artificial intelligence."
+korean_metadata:
+  title: "학문의 경계를 넘는 교육"
+  description: "화학공학과 에너지 시스템 연구를 바탕으로 수리최적화, 컴퓨터과학, 인공지능의 원리를 실제 공학 문제에 연결해 직접 설계한 교과목과 강의 자료입니다."
 permalink: /courses/
 ---
 <section class="log-hero course-hero">
-  <h1><span data-lang-panel="en">Chemical Engineering Courses</span><span data-lang-panel="ko" hidden>화학공학 강의</span></h1>
-  <p><span data-lang-panel="en">Courses on process modeling, prediction, optimization, and operating decisions, alongside practical data structures, algorithms, and SQL for learners without a computer science background. Each course lists its prerequisites, weekly plan, and available materials.</span><span data-lang-panel="ko" hidden>공정 모델링과 예측·최적화·운전 의사결정 강의와 함께, 컴퓨터공학 비전공자를 위한 실무 자료구조·알고리즘·SQL 과정을 제공합니다. 과목별로 선수 지식, 주차별 계획, 현재 제공하는 자료를 안내합니다.</span></p>
+  <h1>
+    <span data-lang-panel="en">{{ page.title | escape }}</span>
+    <span data-lang-panel="ko" hidden>{{ page.korean_metadata.title | escape }}</span>
+  </h1>
+  <div class="post-intro" data-lang-panel="en" lang="en">
+    <p>Whenever I explore a new field, I find myself asking a question.</p>
+    <p><em>If I were to teach this subject to students encountering it for the first time, where would I begin, and how would I guide them through a semester?</em></p>
+    <p>My research in chemical engineering and energy systems has led me to explore mathematical optimization, computer science, artificial intelligence, and other disciplines. Along the way, I have developed my own courses and teaching materials, with particular attention to how students can build intuition, understand fundamental principles, and apply what they learn to real engineering problems.</p>
+  </div>
+  <div class="post-intro" data-lang-panel="ko" lang="ko" hidden>
+    <p>새로운 학문을 공부할 때면 늘 한 가지 질문을 스스로에게 던집니다.</p>
+    <p><em>이 분야를 처음 접하는 학생들에게 한 학기 동안 강의한다면, 무엇부터 어떤 순서로 가르칠 것인가?</em></p>
+    <p>화학공학과 에너지 시스템을 연구하면서 수리최적화, 컴퓨터과학, 인공지능 등 다양한 분야로 학문적 관심을 넓혀 왔습니다. 그 과정에서 학생들이 직관적으로 개념을 받아들이고, 기초 원리를 깊이 이해하며, 나아가 실제 공학 문제에 응용할 수 있도록 교과목을 직접 설계하고 강의 자료를 만들었습니다.</p>
+  </div>
 </section>
 <section class="course-catalog" aria-label="Courses">
   {% for course in site.data.courses %}

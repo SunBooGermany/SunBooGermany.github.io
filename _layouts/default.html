@@ -80,6 +80,14 @@
         document.documentElement.classList.toggle("lang-ko", activeLang === "ko");
         document.documentElement.classList.toggle("lang-en", activeLang === "en");
 
+        {% if page.korean_metadata %}
+        var metadata = activeLang === "ko"
+          ? {{ page.korean_metadata | jsonify }}
+          : { title: {{ resolved_title | jsonify }}, description: {{ page.description | jsonify }} };
+        document.title = metadata.title + " | Sunwoo Kim";
+        document.querySelector('meta[name="description"]').content = metadata.description;
+        {% endif %}
+
         panels.forEach(function (panel) {
           panel.hidden = panel.getAttribute("data-lang-panel") !== activeLang;
         });
