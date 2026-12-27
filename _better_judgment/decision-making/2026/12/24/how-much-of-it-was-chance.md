@@ -30,11 +30,11 @@ For someone who ended up in that chat, running into me on the subway might have 
 
 “Will AI replace me?” strikes me as the same kind of question. Suppose I figure it will anyway and start letting it make my decisions for me, one by one. Even in a world where I could put AI to good use and still call the shots, my prediction might well come true for me.
 
-It can work the other way, too. If I’m afraid AI will widen the gap between people, I can ask myself what I could do to prove that prediction wrong and then go do it. If the gap never widens because people heard that prediction and acted on it, I’d say it was a pretty useful prediction despite being wrong.
+If we all came to rely on a centralized superintelligent AI to tell us what to like and what to do, we’d have reduced ourselves to livestock.
 
-So what kind of world do I want to live in? I want to live in one where people work well with AI and still have the final say. The aim of my research is to develop technology that could bring that day closer.
+So what kind of world do I want to live in? I want to help build a society where people can be themselves and pursue their dreams on their own terms. That’s the future I’m working toward in my research today.
 
-I go to work each day in the same spirit I’d bring to volunteering. I do the research I want to do. It turns out I get paid for it. I hope the technology I develop is worth more to other people than the salary I earn. If it is, I’d count the difference as volunteer work.
+I go to work each day in the same spirit I’d bring to volunteering. I do the research I want to do. It turns out I get paid for it. Through my work, I try to give more back to society than I receive. If I do, I count the difference as volunteer work.
 
 I started all those conversations on the subway because I wanted to make friends. Yet someone else got to know a whole group of people in that chat just by running into me. I’d like my research to work that way, too.
 
@@ -48,10 +48,10 @@ I started all those conversations on the subway because I wanted to make friends
 
 ‘AI가 나를 대체할까?’ 하는 질문도 비슷하다. 어차피 그렇게 될 거라고 생각해서 내가 판단할 일까지 하나씩 AI에 넘겨버리면 어떨까. 내가 주도권을 쥐고 AI를 얼마든지 잘 쓸 수 있는 세상이 와도 나한테는 내 예상이 맞아떨어질지 모른다.
 
-반대로 AI 때문에 사람들 사이의 격차가 더 벌어질까 봐 두렵다면 그 예상이 빗나가도록 내가 뭘 할 수 있을지 고민하고 실제로 해보면 된다. 그 예측을 듣고 사람들이 움직인 덕분에 격차가 벌어지지 않았다면 틀리고도 꽤 쓸모 있는 예측이지 않나.
+우리가 뭘 좋아할지, 뭘 해야 할지까지 중앙집권적인 초지능 AI에 맡기고 산다면 그건 인간이 가축으로 전락한 사회다.
 
-그럼 나는 어떤 세상에서 살고 싶은가? 나는 AI와 잘 맞물려 일하면서도 판단의 주도권은 사람이 쥐고 있는 세상에서 살고 싶다. 지금 나는 그런 세상을 앞당길 기술을 개발하려고 연구하고 있다.
+그럼 나는 어떤 세상에서 살고 싶은가? 사람들이 저마다의 개성과 주체성을 갖고 자기 꿈을 펼치는 사회를 만들고 싶다. 나는 오늘도 내가 바라는 미래를 위해 연구하고 있다.
 
-나는 늘 봉사하는 마음으로 직장에 다닌다. 나는 내가 하고 싶은 연구를 한다. 그랬더니 월급을 받는다. 기왕이면 그렇게 만든 기술이 남들에게 내 월급보다 더 큰 가치를 줬으면 좋겠다. 그러면 그 차이만큼은 내가 봉사한 셈이다.
+나는 늘 봉사하는 마음으로 직장에 다닌다. 나는 내가 하고 싶은 연구를 한다. 그랬더니 월급을 받는다. 이 일로 내가 받은 것보다 더 큰 가치를 사회에 돌려주려고 노력한다. 그럼 그 차이만큼은 내가 봉사한 셈이다.
 
 지하철에서 그렇게 말을 걸고 다닌 것도 내가 친구를 사귀고 싶어서였다. 그런데 누군가는 나 한 사람만 우연히 만나고도 그 단톡방에서 여러 사람을 알게 됐다. 내가 하는 연구도 그랬으면 좋겠다.
