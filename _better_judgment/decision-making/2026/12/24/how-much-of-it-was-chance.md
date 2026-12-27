@@ -16,8 +16,8 @@ tags:
   - "artificial intelligence"
   - "work"
   - "prediction"
-excerpt: "Would I make a lot of Korean friends as an exchange student? To predict that, you’d have to know what I’d do on the subway."
-excerpt_ko: "교환학생을 가면 한국 친구들을 많이 사귈 수 있을까? 그걸 예측하려면 내가 지하철에서 뭘 할지도 알아야 한다."
+excerpt: "Will I make a lot of friends as an exchange student? Will AI replace me? To me, the two questions are similar."
+excerpt_ko: "교환학생을 가서 친구를 많이 사귈 수 있을까? AI가 나를 대체할까? 내게 이 두 질문은 비슷하다."
 language: "en-ko"
 has_korean_note: false
 ---
