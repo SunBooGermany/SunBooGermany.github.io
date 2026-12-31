@@ -324,8 +324,8 @@
   level_ko: "입문 · 컴퓨터공학 비전공자 대상"
   duration: "8 weeks"
   duration_ko: "8주"
-  availability: "Weeks 1–5 available"
-  availability_ko: "1~5주차 공개"
+  availability: "Weeks 1–6 available"
+  availability_ko: "1~6주차 공개"
   question: "Data analysis and AI research begin with finding the right data for your research question. To build an AI model that predicts equipment failures, for example, you need to link years of operating logs with maintenance records and organize the data from before and after each failure. SQL lets you retrieve and transform the information you need from large databases. It’s a foundational skill for data analysis, machine learning, and data engineering."
   question_ko: "데이터 분석과 인공지능 연구의 첫 단계는 연구 목적에 맞는 데이터를 확보하는 일입니다. 예를 들어 설비 고장을 예측하는 AI를 개발하려면 수년간의 운전 기록과 정비 이력을 연결해 고장 전후의 데이터를 정리해야 합니다. SQL은 데이터베이스에 저장된 방대한 데이터에서 필요한 정보를 추출하고 가공하는 언어로, 데이터 분석과 머신러닝, 데이터 엔지니어링의 기초가 됩니다."
   prerequisites: "Familiarity with spreadsheet rows and columns. Prior programming, database, and algorithms courses are not required. Small Python examples are introduced when connecting queries to an application."
@@ -336,8 +336,8 @@
   learning_outcome_ko: "수업을 마치면 업무에 필요한 보고서를 자동으로 생성하고, 연구에 필요한 실험 데이터를 정리하거나 머신러닝 모델을 학습시키기 위한 데이터셋을 직접 구축할 수 있습니다."
   companion_id: "practical-algorithms"
   materials_ready: true
-  release_summary: "Weeks 1–4 cover basic queries, aggregation, joins, subqueries and CTEs. In Week 5, use window functions to track running totals and compare the latest valid tank reading with the previous one. Each week includes worked examples and a SQLite database."
-  release_summary_ko: "1~4주차에는 기본 조회, 집계, JOIN, 서브쿼리와 CTE를 익힙니다. 5주차에는 윈도 함수로 주문 누적액을 구하고 탱크별로 최신 유효 측정값과 직전 값을 비교합니다. 각 주차에 예제 풀이와 SQLite 실습 데이터가 있습니다."
+  release_summary: "Weeks 1–5 cover queries, aggregation, joins, subqueries, CTEs and window functions. In Week 6, compare monthly production across plants and use constraints and transactions to prevent duplicate stock deductions. Each week includes worked examples and a SQLite database."
+  release_summary_ko: "1~5주차에는 조회, 집계, JOIN, 서브쿼리, CTE, 윈도 함수를 익힙니다. 6주차에는 공장별 월 생산량을 비교하고 제약조건과 트랜잭션으로 재고가 두 번 차감되는 일을 막습니다. 각 주차에 예제 풀이와 SQLite 실습 데이터가 있습니다."
   weeks:
     - number: 1
       title: "Tables, grain, and basic queries"
@@ -412,10 +412,15 @@
     - number: 6
       title: "Schema constraints and controlled writes"
       title_ko: "스키마 제약과 데이터 변경"
-      topics: "CREATE TABLE, types, NOT NULL/UNIQUE/CHECK, INSERT/UPDATE/DELETE, and transactions."
-      topics_ko: "CREATE TABLE·자료형·NOT NULL·UNIQUE·CHECK, INSERT·UPDATE·DELETE와 트랜잭션."
-      deliverable: "A small schema and a write exercise that checks affected rows and rollback behavior."
-      deliverable_ko: "작은 스키마와 변경 행 수·롤백 동작을 확인한 쓰기 실습."
+      url: "/courses/practical-sql/week-06/"
+      practice_url: "/courses/practical-sql/week-06-practice/"
+      bundle_url: "/assets/courses/practical-sql/week-06-materials.zip"
+      pdf_en: "/assets/courses/practical-sql/week-06-en.pdf"
+      pdf_ko: "/assets/courses/practical-sql/week-06-ko.pdf"
+      topics: "Monthly totals, composite indexes, CREATE TABLE, types and constraints, INSERT/UPDATE/DELETE, transactions and idempotency."
+      topics_ko: "월별 집계, 복합 인덱스, CREATE TABLE과 자료형·제약조건, INSERT·UPDATE·DELETE, 트랜잭션과 멱등성."
+      deliverable: "A monthly production report and an inventory schema with tests for transfers, rollback and duplicate requests."
+      deliverable_ko: "공장별 월 생산량 보고서와 재고 스키마, 창고 간 이동·롤백·주문 재전송 실습."
       check: "Reject duplicate or invalid records; enable and verify foreign keys; test a failure between two writes."
       check_ko: "중복·잘못된 기록 거부, 외래키 활성화·검사, 두 쓰기 사이의 실패 확인."
     - number: 7
