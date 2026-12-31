@@ -1,8 +1,21 @@
 ---
 layout: paper-note
 title: "Day-ahead scheduling of amine-based CO2 capture for reduced operational variability using a partially convex surrogate"
-description: "Research code will be available after manuscript acceptance."
+description: "How a 0.01% allowance on predicted daily steam use helped reduce flow changes and improve capture tracking in dynamic simulations."
 permalink: /paper-resources/amine-capture-scheduling/
-heading_en: "Day-Ahead Scheduling for Amine-Based CO2 Capture"
-heading_ko: "아민 기반 CO2 포집 공정의 하루 전 운전 계획"
+heading_en: "What if we could use 0.01% more steam?"
+heading_ko: "스팀을 0.01% 더 써도 된다면?"
 ---
+<div data-lang-panel="en" lang="en">
+  <p>I wanted to minimize daily steam use in an amine-based carbon capture plant. We trained a partially input convex neural network (PICNN) on Aspen Plus simulations, requiring convexity only in the gas and solvent flow rates we controlled. This let us solve the steam minimization problem as a linear program. A standard ReLU network required a mixed-integer linear program and made larger errors in predicting steam demand when trained on the same data.</p>
+  <p>In parts of the schedule, the solvent flow rate rose and fell sharply several times in quick succession. If the steam demand curve is flat near its minimum, even a small prediction error can shift the optimal flow rate considerably.</p>
+  <p>My first thought was to penalize the squared rates of change in the flows, as is common in model predictive control (MPC). As I considered how to weight that penalty, I wondered whether we could decide directly how much extra steam to allow. We set a cap on predicted daily steam use 0.01% above the lowest value we had found. Within that limit, we minimized the total variation in gas flow, solvent flow and steam demand.</p>
+  <p>Minimizing total variation took a while. Could we speed it up by starting with just a subset of the PICNN constraints in the linear program (LP)? At each iteration, we checked the flow rates against the PICNN and added constraints only where the LP underestimated steam demand. This was 11.8–29.5 times faster than including all constraints up front. In dynamic simulations, the new schedules reduced total variation by 70.4–81.6% compared with minimizing steam use alone and tracked the 90% capture target more closely.</p>
+</div>
+
+<div data-lang-panel="ko" lang="ko" hidden>
+  <p>아민 기반 탄소 포집 공정의 하루 스팀 사용량을 최소화하고 싶었다. Aspen Plus 모사 데이터로 부분 입력 볼록 신경망(PICNN)을 학습시켰다. 우리가 조절하는 가스·용매 유량에 대해서만 볼록성을 요구하니 혼합정수계획으로 풀던 문제를 선형계획(LP)으로 풀 수 있었다. 같은 데이터로 학습한 일반 ReLU 신경망보다 스팀 수요 예측 오차도 작았다.</p>
+  <p>일부 구간에서는 용매 유량이 짧은 시간에 큰 폭으로 여러 번 오르내렸다. 최적점 부근에서 유량에 따른 스팀 수요 곡선이 완만하다면, 작은 예측 오차만으로도 최적 운전점이 크게 달라질 수 있다.</p>
+  <p>처음엔 모델 예측 제어(MPC)에서처럼 유량 변화율의 제곱에 페널티를 주려 했다. 가중치를 얼마로 할까 고민하다가, 스팀을 얼마나 더 써도 될지 직접 정하면 어떨까 싶었다. 하루 예상 스팀 사용량의 상한을 앞서 찾은 최저치보다 0.01% 높게 잡고 그 안에서 가스·용매 유량과 스팀 수요의 총변동을 최소화했다.</p>
+  <p>총변동을 최소화하는 데 시간이 꽤 걸렸다. PICNN의 제약식 중 일부만 LP에 넣고 시작하면 더 빨리 풀 수 있지 않을까? 매번 구한 유량을 PICNN에 대입해 보고, LP가 스팀 수요를 과소평가한 지점에만 제약식을 추가했다. 모든 제약식을 처음부터 넣을 때보다 11.8~29.5배 빨랐다. 동적 모사에선 스팀 사용량만 최소화했을 때보다 총변동이 70.4~81.6% 줄고 포집률도 목표치 90%를 더 잘 따라갔다.</p>
+</div>
