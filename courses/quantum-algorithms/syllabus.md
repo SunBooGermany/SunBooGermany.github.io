@@ -18,13 +18,13 @@ permalink: /courses/quantum-algorithms/syllabus/
 
 ## Course purpose
 
-Two light sources produce the same number of clicks at each detector. What experiment can tell them apart? We start by recombining the paths and tracing each contribution to a detector. We then follow the same reasoning through superconducting circuits, trapped ions and neutral atoms.
+How can a laser pulse applied to an ion and a microwave pulse sent to a superconducting circuit implement the same quantum gate? We examine how each device prepares, controls and measures a qubit. Simulations show how superposition and interference affect the results.
 
-The next step is to design a circuit around a question. To find an investment that meets a demand threshold, what should the circuit mark? To estimate average procurement cost, what should a single measurement tell us? Each example connects a physical observation to an algorithm and the cost of running it.
+We describe each gate mathematically as an operator, then trace how operators work together in an algorithm. In Grover’s search, we ask how a change of sign can help us find an item. In phase and amplitude estimation, we follow the steps that let us infer a quantity such as mean procurement cost from measurement results.
 
 ## Audience and prerequisites
 
-This ten-week course is for students and engineers new to quantum computing. Familiarity with fractions, probabilities and angles is sufficient to start. The course introduces complex amplitudes and matrix operations as they arise. The opening experiments run in a browser.
+This ten-week course is for students and engineers new to quantum computing. Introductory physics, matrix operations and the complex plane are helpful background. No prior study of these topics is required. We explain the concepts as they arise. The first two weeks of experiments run in a browser.
 
 ## Learning outcomes
 
@@ -53,13 +53,13 @@ This ten-week course is for students and engineers new to quantum computing. Fam
 
 ## 과목의 목적
 
-두 광원에서 광자를 하나씩 보냈더니 두 검출기가 각각 절반씩 울렸습니다. 어떤 실험을 하면 두 광자를 준비한 방법이 달랐는지 알 수 있을까요? 두 광경로를 다시 합치고 각 경로가 검출 결과에 얼마나 기여하는지 추적합니다. 초전도 회로와 이온, 중성원자에서도 같은 원리로 측정 결과를 설명합니다.
+이온에 레이저를 비추는 장치와 초전도 회로에 마이크로파를 보내는 장치는 어떻게 같은 양자 게이트를 구현할까요? 각 장치에서 큐비트를 준비하고 조작한 뒤 어떻게 측정하는지 살펴봅니다. 모의실험으로 중첩과 간섭이 측정 결과에 미치는 영향을 확인합니다.
 
-이후에는 풀고 싶은 문제에 맞춰 회로를 설계합니다. 수요를 충족하는 투자안을 찾으려면 어떤 경우를 표시해야 할까요? 평균 조달비용을 추정하려면 어떤 값을 측정해야 할까요? 각 문제에서 측정할 값과 그 값을 얻기 위해 필요한 연산 횟수를 함께 따져 봅니다.
+각 게이트의 작용을 수학적으로 표현하는 연산자를 배우고, 알고리즘에서 이 연산자들을 어떻게 조합하는지 살펴봅니다. 그로버 검색에서는 진폭의 부호를 바꾸는 일이 원하는 항목을 찾는 데 어떻게 도움이 되는지 계산합니다. 위상 추정과 진폭 추정을 배운 뒤에는 측정 결과로 여러 수요 시나리오의 평균 조달비용을 추정합니다.
 
 ## 수강 대상과 선수 지식
 
-양자컴퓨팅을 처음 접하는 학생과 엔지니어를 위한 10주 과정입니다. 분수와 확률, 각도의 의미를 알면 시작할 수 있습니다. 복소 진폭과 행렬 연산은 회로 계산에 필요한 시점에 소개합니다. 첫 두 주의 실습은 웹 브라우저에서 진행합니다.
+양자컴퓨팅을 처음 접하는 학생과 엔지니어를 위한 10주 과정입니다. 일반물리학의 기초와 행렬 연산, 복소평면을 알면 도움이 됩니다. 미리 공부할 필요는 없습니다. 필요한 개념은 수업에서 설명합니다. 첫 두 주의 실습은 웹 브라우저에서 진행합니다.
 
 ## 학습 목표
 

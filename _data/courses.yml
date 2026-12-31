@@ -430,11 +430,11 @@
     deliverable_ko: 오차의 중앙값·90백분위수와 오라클 호출 수
   description: Read measurements from photons and atoms and calculate the output of a quantum circuit. Explore how interference works in Grover search, phase estimation and amplitude estimation.
   description_ko: 광자와 원자의 측정 기록을 읽고 양자회로의 출력을 계산합니다. 간섭을 이용해 원하는 항목을 찾는 그로버 검색과 위상 추정, 진폭 추정의 원리를 배웁니다.
-  question: If two detectors click equally often, were the photons prepared in the same way? Recombine the paths to see whether the preparation methods can be distinguished.
-  question_ko: 두 검출기가 똑같이 절반씩 울리면 광자를 준비한 방법도 같을까요? 빛이 지나는 두 경로를 다시 합쳐서 두 준비 방법을 구별할 수 있는지 살펴봅니다.
-  learning_method: Locate the input and detector in a diagram. Predict the effect of one change, compare simulated counts with predicted probabilities, then add the path amplitudes to explain the result.
-  learning_method_ko: 장치 그림에서 입력과 검출기를 찾고, 조건 하나를 바꾸기 전에 결과를 예상합니다. 모의실험의 검출 횟수를 이론 확률과 비교한 뒤, 각 경로의 진폭을 더해 결과를 설명합니다.
-  prerequisites: You can start with fractions, probabilities and angles. Complex numbers and matrices are introduced through circuit calculations. The first two weeks of experiments run in a browser.
-  prerequisites_ko: 분수와 확률, 각도의 의미를 알면 시작할 수 있습니다. 복소수와 행렬은 회로를 계산할 때 소개합니다. 처음 두 주의 실습은 웹 브라우저에서 진행합니다.
+  question: Some quantum computers use laser pulses to control ions. Others use microwaves to control superconducting circuits. How can such different devices perform the same calculation? We look inside the hardware and explore superposition and interference through simulations.
+  question_ko: 이온에 레이저를 비추는 양자컴퓨터도 있고, 초전도 회로에 마이크로파를 보내는 양자컴퓨터도 있습니다. 작동 방식이 이렇게 다른데 어떻게 같은 계산을 할 수 있을까요? 실제 장치의 구조를 살펴보고 모의실험으로 중첩과 간섭의 원리를 익힙니다.
+  learning_method: We represent a physical operation on a qubit as a gate in a circuit and as an operator in an equation. How do we combine these operators? In Grover’s search, multiplying the target amplitude by −1 changes its sign but leaves the measurement probabilities unchanged. We work out which operation to apply next to make the target more likely to appear.
+  learning_method_ko: 큐비트에 가한 조작을 회로도에서는 양자 게이트로, 수식에서는 연산자로 나타냅니다. 이 연산자들을 어떻게 조합할까요? 그로버 검색에서는 찾으려는 항목의 진폭에 −1을 곱합니다. 이때 부호는 바뀌지만 측정 확률은 그대로입니다. 다음에 어떤 연산을 해야 그 항목을 찾을 확률이 높아지는지 직접 계산해 봅니다.
+  prerequisites: Some background in introductory physics, matrix operations or the complex plane helps, but none is required. We introduce the ideas as we need them. Heard of Schrödinger’s cat? Then you’ve already done some of the prep work.
+  prerequisites_ko: 일반물리학을 배웠거나 행렬 연산과 복소평면에 익숙하면 도움이 됩니다. 모두 처음이어도 괜찮습니다. 필요한 개념은 수업에서 그때그때 설명합니다. ‘슈뢰딩거의 고양이’라는 말은 들어 보셨다고요? 그럼 벌써 예습을 하셨네요.
   release_summary: Week 1 covers photon interference and superconducting circuits. Week 2 connects ion and neutral atom control and readout to quantum gates. Both weeks include lecture slides, English and Korean PDFs, and 14 simulations in total.
   release_summary_ko: 1주차에는 광자 간섭과 초전도 회로를, 2주차에는 이온과 중성원자의 제어 및 측정과 양자 게이트를 다룹니다. 두 주차의 강의노트와 한영 PDF, 모의실험 14개를 공개했습니다.
