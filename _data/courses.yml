@@ -339,69 +339,102 @@
   title: Foundations of Quantum Algorithms
   title_ko: 양자 알고리즘의 기초
   url: /courses/quantum-algorithms/
-  syllabus_url: /courses/quantum-algorithms/#weeks
-  description: Learn how to read signals from photons and atoms and control a qubit. Follow interference through quantum circuits to understand Grover search, phase estimation and amplitude estimation.
-  description_ko: 광자와 원자의 측정 기록을 해석하고 큐비트를 제어하는 방법을 배운다. 양자회로에서 일어나는 간섭을 이용해 Grover 검색과 위상 추정, 진폭 추정의 원리를 설명한다.
-  duration: 10 weeks
-  duration_ko: 10주
+  syllabus_url: /courses/quantum-algorithms/syllabus/
   level: Undergraduate introduction
   level_ko: 학부 입문
+  duration: 10 weeks
+  duration_ko: 10주
   availability: Weeks 1 and 2 available
   availability_ko: 1·2주차 공개
+  materials_ready: true
   weeks:
   - number: 1
     title: Qubits in optical paths and superconducting circuits
     title_ko: 광자와 초전도 회로로 이해하는 큐비트
-    topics: Follow the clicks of a single photon, calculate interference and read out a microwave-driven qubit with a resonator.
-    topics_ko: 광자 한 개가 남긴 검출 기록에서 출발해 간섭을 계산하고, 마이크로파로 만든 중첩을 공진기로 읽는다.
+    topics: Compare interference in two optical paths with the response of a qubit to a microwave pulse.
+    topics_ko: 두 광경로를 합쳤을 때의 간섭과 마이크로파 펄스에 따른 초전도 큐비트의 변화를 살펴봅니다.
+    deliverable: Detector probabilities with and without the splitter, and readouts by pulse length
+    deliverable_ko: 분할기 유무에 따른 검출 확률표와 펄스 길이별 측정값
     url: /courses/quantum-algorithms/week-01/
+    practice_url: /courses/quantum-algorithms/week-01-practice/
     pdf_en: /assets/courses/quantum-algorithms/week-01-en.pdf
     pdf_ko: /assets/courses/quantum-algorithms/week-01-ko.pdf
+    bundle_url: /assets/courses/quantum-algorithms/week-01-materials.zip
   - number: 2
     title: From ions and neutral atoms to quantum circuits
     title_ko: 이온과 중성원자에서 양자회로까지
-    topics: Interpret a fluorescence image and calculate how phase and entanglement affect a two-qubit circuit.
-    topics_ko: 형광 사진 한 장에 담긴 정보를 해석하고, 두 큐비트의 위상과 얽힘이 회로의 출력에 미치는 영향을 계산한다.
+    topics: Read fluorescence records and track amplitudes through two-qubit gates.
+    topics_ko: 형광으로 상태를 읽고 두 큐비트의 진폭이 게이트를 지날 때 어떻게 바뀌는지 추적합니다.
+    deliverable: Ion readouts and an amplitude table for circuits with Z and CZ
+    deliverable_ko: 두 이온의 형광 판독표와 Z·CZ 회로의 단계별 진폭표
     url: /courses/quantum-algorithms/week-02/
+    practice_url: /courses/quantum-algorithms/week-02-practice/
     pdf_en: /assets/courses/quantum-algorithms/week-02-en.pdf
     pdf_ko: /assets/courses/quantum-algorithms/week-02-ko.pdf
+    bundle_url: /assets/courses/quantum-algorithms/week-02-materials.zip
   - number: 3
     title: Qubits and measurement
     title_ko: 큐비트와 측정
-    topics: Which gate before readout distinguishes two states that give identical measurement probabilities?
-    topics_ko: 측정 확률이 같은 두 상태를 구별하려면 측정 직전에 어떤 게이트를 넣을까?
+    topics: Distinguish two states with identical measurement statistics using one final gate.
+    topics_ko: 같은 측정 통계를 보이는 두 상태를 마지막 게이트로 구별합니다.
+    deliverable: Probabilities before and after the gate
+    deliverable_ko: 게이트 적용 전후의 측정 확률표
   - number: 4
     title: Tensor products, entanglement and partial measurement
     title_ko: 텐서곱, 얽힘, 부분 측정
-    topics: Compare the probabilities for one qubit of a Bell pair with the joint probabilities for both.
-    topics_ko: 얽힌 두 큐비트 중 하나만 읽을 때와 둘을 함께 읽을 때의 확률을 비교한다.
+    topics: Compare individual and joint readouts of an entangled pair.
+    topics_ko: 얽힌 두 큐비트 중 하나만 읽을 때와 둘을 함께 읽을 때를 비교합니다.
+    deliverable: Joint and marginal distributions for a Bell pair
+    deliverable_ko: 벨 상태의 결합분포와 각 큐비트의 주변분포
   - number: 5
     title: Computation and uncomputation
     title_ko: 계산하고 되돌리는 회로
-    topics: Flag demand above capacity, then return the temporary bits to zero.
-    topics_ko: 수요가 설비용량을 넘는 경우를 표시하고 계산에 쓴 보조 비트를 0으로 되돌린다.
+    topics: Flag demand above capacity and restore the temporary bits.
+    topics_ko: 수요가 설비용량을 넘는 경우를 표시하고 보조 비트를 초기화합니다.
+    deliverable: A four-case truth table and the uncomputation circuit
+    deliverable_ko: 수요 네 가지의 진리표와 역계산 회로
   - number: 6
     title: Oracle specifications and cost accounting
     title_ko: 오라클 계약과 비용 측정
-    topics: Specify the inputs and outputs of an oracle. Compare preparing a cost table with computing each cost on demand.
-    topics_ko: 오라클이 받는 입력과 돌려주는 값을 정하고, 비용표를 준비하는 경우와 매번 계산하는 경우를 비교한다.
+    topics: Specify oracle inputs and outputs. Compare cost lookup with computation on demand.
+    topics_ko: 오라클의 입력과 출력을 정하고 비용표를 미리 만들 때와 매번 계산할 때를 비교합니다.
+    deliverable: Cost comparison including state preparation and uncomputation
+    deliverable_ko: 상태 준비와 역계산을 포함한 비용 비교표
   - number: 7
     title: Grover search and lower bounds
     title_ko: Grover 검색과 하한
-    topics: See how two reflections produce a rotation and count the queries needed to find a qualifying investment.
-    topics_ko: 두 번의 반사가 어떻게 회전이 되는지 살펴보고, 조건에 맞는 투자안을 찾는 데 필요한 질의 수를 계산한다.
+    topics: Use the rotation produced by two reflections to count search queries.
+    topics_ko: 두 번의 반사가 만드는 회전으로 검색에 필요한 질의 수를 계산합니다.
+    deliverable: Iteration counts and stopping rules by number of marked items
+    deliverable_ko: 표시된 항목 수에 따른 반복 횟수와 종료 조건
   - number: 8
     title: Quantum Fourier transform and phase estimation
     title_ko: 양자 푸리에 변환과 위상 추정
-    topics: Estimate phases of one quarter and one fifth of a turn with three control qubits and compare the errors.
-    topics_ko: 제어 큐비트 세 개로 위상 1/4주기와 1/5주기를 추정하고 오차를 비교한다.
+    topics: Estimate phases of one quarter and one fifth of a turn with three control qubits.
+    topics_ko: 제어 큐비트 세 개로 1/4주기와 1/5주기의 위상을 읽습니다.
+    deliverable: Phase errors and corresponding circuit depths
+    deliverable_ko: 두 위상의 추정 오차와 회로 깊이 비교표
   - number: 9
     title: Deriving the amplitude estimation theorem
     title_ko: 진폭 추정 정리 재유도
-    topics: Recover the probability of a marked outcome from a rotation angle and use it to estimate mean procurement cost in four scenarios.
-    topics_ko: 회전각으로부터 표시된 결과의 확률을 구하고 네 가지 수요 시나리오의 평균 조달비용을 복원한다.
+    topics: Infer a marked probability from a rotation angle and estimate mean procurement cost.
+    topics_ko: 회전각에서 표시 확률을 구하고 평균 조달비용을 추정합니다.
+    deliverable: A calculation recovering mean cost across four demand scenarios
+    deliverable_ko: 네 수요 시나리오의 기대비용을 복원하는 계산식
   - number: 10
     title: Estimator distributions and query counts
     title_ko: 추정량의 분포와 호출 수
-    topics: Repeat amplitude estimation to examine the error distribution. Count circuit executions and oracle calls separately.
-    topics_ko: 양자 진폭 추정을 반복해 오차의 분포를 살펴보고, 회로 실행 횟수와 오라클 호출 수를 구분해 센다.
+    topics: Repeat amplitude estimation and compare errors with operation counts.
+    topics_ko: 진폭 추정을 반복해 오차 분포와 연산 횟수를 비교합니다.
+    deliverable: Median and 90th percentile errors and oracle call counts
+    deliverable_ko: 오차의 중앙값·90백분위수와 오라클 호출 수
+  description: Read measurements from photons and atoms and calculate the output of a quantum circuit. Explore how interference works in Grover search, phase estimation and amplitude estimation.
+  description_ko: 광자와 원자의 측정 기록을 읽고 양자회로의 출력을 계산합니다. 간섭을 이용해 원하는 항목을 찾는 그로버 검색과 위상 추정, 진폭 추정의 원리를 배웁니다.
+  question: If two detectors click equally often, were the photons prepared in the same way? Recombine the paths to see whether the preparation methods can be distinguished.
+  question_ko: 두 검출기가 똑같이 절반씩 울리면 광자를 준비한 방법도 같을까요? 빛이 지나는 두 경로를 다시 합쳐서 두 준비 방법을 구별할 수 있는지 살펴봅니다.
+  learning_method: Locate the input and detector in a diagram. Predict the effect of one change, compare simulated counts with predicted probabilities, then add the path amplitudes to explain the result.
+  learning_method_ko: 장치 그림에서 입력과 검출기를 찾고, 조건 하나를 바꾸기 전에 결과를 예상합니다. 모의실험의 검출 횟수를 이론 확률과 비교한 뒤, 각 경로의 진폭을 더해 결과를 설명합니다.
+  prerequisites: You can start with fractions, probabilities and angles. Complex numbers and matrices are introduced through circuit calculations. The first two weeks of experiments run in a browser.
+  prerequisites_ko: 분수와 확률, 각도의 의미를 알면 시작할 수 있습니다. 복소수와 행렬은 회로를 계산할 때 소개합니다. 처음 두 주의 실습은 웹 브라우저에서 진행합니다.
+  release_summary: Week 1 covers photon interference and superconducting circuits. Week 2 connects ion and neutral atom control and readout to quantum gates. Both weeks include lecture slides, English and Korean PDFs, and 14 simulations in total.
+  release_summary_ko: 1주차에는 광자 간섭과 초전도 회로를, 2주차에는 이온과 중성원자의 제어 및 측정과 양자 게이트를 다룹니다. 두 주차의 강의노트와 한영 PDF, 모의실험 14개를 공개했습니다.

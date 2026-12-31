@@ -1,11 +1,14 @@
 {% assign course = site.data.courses | where: 'id', page.course_id | first %}
 {% assign companion = site.data.courses | where: 'id', course.companion_id | first %}
+{% assign week_count = course.weeks | size %}
+{% assign weeks_en = week_count %}
+{% if week_count == 8 %}{% assign weeks_en = 'Eight' %}{% elsif week_count == 10 %}{% assign weeks_en = 'Ten' %}{% endif %}
 <section class="log-hero course-hero">
   <h1><span data-lang-panel="en">{{ course.title }}</span><span data-lang-panel="ko" hidden>{{ course.title_ko }}</span></h1>
   <p><span data-lang-panel="en">{{ course.description }}</span><span data-lang-panel="ko" hidden>{{ course.description_ko }}</span></p>
   <div class="note-meta"><span data-lang-panel="en">{{ course.level }} · {{ course.duration }}</span><span data-lang-panel="ko" hidden>{{ course.level_ko }} · {{ course.duration_ko }}</span></div>
   <div class="course-actions">
-    <a class="button primary" href="{{ course.syllabus_url | relative_url }}"><span data-lang-panel="en">Eight-week syllabus</span><span data-lang-panel="ko" hidden>8주 강의계획서</span></a>
+    <a class="button primary" href="{{ course.syllabus_url | relative_url }}"><span data-lang-panel="en">{{ weeks_en }}-week syllabus</span><span data-lang-panel="ko" hidden>{{ week_count }}주 강의계획서</span></a>
     <a class="button secondary" href="{{ '/courses/' | relative_url }}"><span data-lang-panel="en">All courses</span><span data-lang-panel="ko" hidden>전체 강의</span></a>
     {% if course.bundle_url %}<a class="button secondary" href="{{ course.bundle_url | relative_url }}" download><span data-lang-panel="en">Week 1 materials</span><span data-lang-panel="ko" hidden>1주차 자료 내려받기</span></a>{% endif %}
     {% for week in course.weeks %}
@@ -19,10 +22,12 @@
   <p><span data-lang-panel="en">{{ course.learning_method }}</span><span data-lang-panel="ko" hidden>{{ course.learning_method_ko }}</span></p>
   <h3><span data-lang-panel="en">Before you start</span><span data-lang-panel="ko" hidden>시작에 필요한 지식</span></h3>
   <p><span data-lang-panel="en">{{ course.prerequisites }}</span><span data-lang-panel="ko" hidden>{{ course.prerequisites_ko }}</span></p>
+  {% if course.companion_id and companion %}
   <p><span data-lang-panel="en">This course and <a href="{{ companion.url | relative_url }}">{{ companion.title }}</a> can be taken independently. Choose SQL first for table-based analysis, or algorithms first for Python data processing.</span><span data-lang-panel="ko" hidden>이 과목과 <a href="{{ companion.url | relative_url }}">{{ companion.title_ko }}</a>은 독립적으로 수강할 수 있습니다. 표 데이터 분석이 급하다면 SQL부터, Python 데이터 처리가 필요하다면 알고리즘부터 시작합니다.</span></p>
+  {% endif %}
 </section>
-<section class="course-weeks" aria-labelledby="weekly-plan">
-  <h2 id="weekly-plan"><span data-lang-panel="en">Eight-week plan</span><span data-lang-panel="ko" hidden>8주 학습 계획</span></h2>
+<section class="course-weeks" id="weeks" aria-labelledby="weekly-plan">
+  <h2 id="weekly-plan"><span data-lang-panel="en">{{ weeks_en }}-week plan</span><span data-lang-panel="ko" hidden>{{ week_count }}주 학습 계획</span></h2>
   {% if course.materials_ready and course.id == 'practical-algorithms' %}
   <p><span data-lang-panel="en">{{ course.release_summary }} Use the <a href="{{ '/courses/practical-algorithms/reference/' | relative_url }}">Week 1 reference sheets</a> and <a href="{{ '/courses/practical-algorithms/instructor/' | relative_url }}">instructor guide</a> alongside the exercises.</span><span data-lang-panel="ko" hidden>{{ course.release_summary_ko }} <a href="{{ '/courses/practical-algorithms/reference/' | relative_url }}">1주차 참고표</a>와 <a href="{{ '/courses/practical-algorithms/instructor/' | relative_url }}">교사용 진행안</a>을 실습과 함께 사용합니다.</span></p>
   {% elsif course.materials_ready %}

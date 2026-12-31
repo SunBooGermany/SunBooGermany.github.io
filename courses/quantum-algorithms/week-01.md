@@ -14,6 +14,7 @@ pdf_ko: /assets/courses/quantum-algorithms/week-01-ko.pdf
 korean_metadata:
   title: 1주차 · 광자와 초전도 회로로 이해하는 큐비트
   description: 광자 한 개가 남긴 검출 기록에서 출발해 간섭을 계산하고, 마이크로파로 만든 중첩을 공진기로 읽는다.
+practice_note: /courses/quantum-algorithms/week-01-practice/
 ---
 
 ## Can two 50–50 sources give different results?

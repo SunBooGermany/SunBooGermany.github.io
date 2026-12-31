@@ -14,6 +14,7 @@ pdf_ko: /assets/courses/quantum-algorithms/week-02-ko.pdf
 korean_metadata:
   title: 2주차 · 이온과 중성원자에서 양자회로까지
   description: 형광 사진 한 장에 담긴 정보를 해석하고, 두 큐비트의 위상과 얽힘이 회로의 출력에 미치는 영향을 계산한다.
+practice_note: /courses/quantum-algorithms/week-02-practice/
 ---
 
 ## What does one bright spot tell us?
