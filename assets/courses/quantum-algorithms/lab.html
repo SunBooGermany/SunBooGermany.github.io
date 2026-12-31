@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Foundations of Quantum Algorithms · Sunwoo Kim</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,"Malgun Gothic",sans-serif;color:#17201c;word-break:keep-all;background:#f5f7f6}main{max-width:865px;margin:auto;padding:18px 22px 48px}header,.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header{justify-content:space-between}small{font-weight:650;color:#096f63}h1{font-size:clamp(25px,4vw,34px);margin:19px 0 0;line-height:1.3}p{margin:9px 0 16px}article{padding:16px 22px;background:white;border:1px solid #dce3df;border-radius:8px}button{font:inherit;font-size:15px;min-height:42px;color:inherit;cursor:pointer;padding:6px 14px;background:white;border:1px solid #b7c6c1;border-radius:23px}button:is(:hover,:focus-visible){border-color:#057568}button[aria-pressed="true"],#run{background:#142334;color:white}input{min-width:80px;max-width:320px;flex:1;accent-color:#08796b;min-height:42px}output{font-variant-numeric:tabular-nums;font-weight:600}label,.group{font-size:15px;min-width:130px}#controls .row{margin:8px 0}figure{margin:12px 0 6px}img{display:block;width:100%;max-width:760px;margin:auto}#note{color:#126a5c;font-weight:600;white-space:pre-line}h2{margin:16px 0 10px;font-size:19px}#bars>div{display:grid;grid-template-columns:64px 1fr 77px;gap:12px;align-items:center;margin:9px 0}#bars b{text-align:right;font-weight:500;font-variant-numeric:tabular-nums}.track{background:#edf1f2;height:14px;border-radius:3px}.track div{background:#1364a0;height:100%;border-radius:3px}.track div.neg{background:#ba5122}#sample{font-size:15px}#legend{font-size:14px;color:#4a605c}#sequence{font:600 clamp(15px,2vw,18px)/1.6 "Cambria Math",system-ui,sans-serif;letter-spacing:.01em;text-align:center;background:#f0f5f4;padding:14px}#sequence:empty,#legend:empty{display:none} #close{border:none;background:none;color:#096f63;padding-left:0} #read small{font-weight:400}footer{color:#50625d;margin-top:16px;font-size:14px}
+@media(max-width:550px){main{padding:12px}article{padding:12px}button{font-size:14px;min-height:44px;padding:6px 11px}label,.group{min-width:0}#controls .group{width:100%}.row{gap:6px}#bars>div{gap:5px}}
+#dynamic{margin:auto;text-align:center}#dynamic:empty{display:none}#dynamic svg{width:100%;max-width:540px;display:block;margin:auto;font:15px system-ui, sans-serif;fill:#22384b}
+#dynamic .sites{display:grid;grid-template-columns:repeat(5,1fr);margin:14px auto;gap:5px;max-width:430px}
+.sites b{display:block;border:2px solid #146598;border-radius:50%;font-size:20px;line-height:40px;width:44px;margin:auto}.sites .on b{background:#146598;color:#fff}
+#sequence,#note{overflow-wrap:anywhere}
+</style></head>
+<body><main>
+<header><button id="close"></button><button id="lang"></button></header>
+<h1 id="title"></h1><p id="question"></p>
+<article><div id="controls"></div>
+<figure><img id="fig" alt="" hidden></figure><div id="dynamic"></div><p id="sequence"></p>
+<div id="read" aria-live="polite"><p id="note"></p><h2 id="result"></h2><div id="bars"></div><p id="legend"></p></div>
+<div class="row"><button id="run"></button><span id="sample" role="status"></span></div>
+</article><footer id="foot"></footer></main>
+<script>
+const $=id=>document.getElementById(id), u=new URL(location.href), k=u.searchParams.get('lab')||'counts';
+let en=u.searchParams.get('lang')==='en',state={},prob=[],keys=[],sample=null;
+const l=s=>s.split('~')[en?1:0]||s.split('~')[0], b=['00','01','10','11'], r=Math.SQRT1_2;
+const neat=v=>Math.abs(v)<1e-9?'0':Number(v.toFixed(3)).toString().replace('-','−');
+const pct=v=>Number((100*v).toFixed(2))+'%';
+const vout=(v,names=b)=>v.map((a,i)=>Math.abs(a)<1e-9?'':(a<0?'−':'+')+(Math.abs(Math.abs(a)-1)<1e-8?'':neat(Math.abs(a)))+'|'+names[i]+'⟩').filter(Boolean).join(' ').replace(/^\+/,'');
+function add(tag,parent,txt,cl){let e=document.createElement(tag);if(cl)e.className=cl;if(txt)e.textContent=txt;parent.appendChild(e);return e}
+function title(s,q){$('title').textContent=l(s);$('question').textContent=l(q);document.title=l(s)+' · Sunwoo Kim'}
+function change(){sample=null;draw()}
+function choose(id,label,options,initial=0){
+ let row=add('div',$('controls'),'','row');row.setAttribute('role','group');row.setAttribute('aria-label',l(label));add('span',row,l(label),'group');
+ if(state[id]===undefined)state[id]=initial;
+ options.forEach((s,i)=>{let btn=add('button',row,l(s));btn.dataset.opt=id+i;btn.setAttribute('aria-pressed',i===state[id]);btn.onclick=()=>{state[id]=i;[...row.querySelectorAll('button')].forEach(x=>x.setAttribute('aria-pressed',x===btn));change()}})
+}
+function slider(id,label,low,high,step,initial,unit){
+ let row=add('div',$('controls'),'','row');add('label',row,l(label)).htmlFor=id;
+ let e=add('input',row);e.id=id;e.type='range';e.min=low;e.max=high;e.step=step;state[id]??=initial;e.value=state[id];let d=add('output',row);d.htmlFor=id;
+ const upd=()=>{d.textContent=e.value+' '+l(unit);state[id]=+e.value};upd();e.oninput=()=>{upd();change()}
+}
+function setup(){
+ document.documentElement.lang=en?'en':'ko';$('lang').textContent=en?'한국어':'English';
+ $('close').textContent=l('← 강의로 돌아가기~← Return to lecture');
+ $('controls').replaceChildren();
+ $('foot').textContent=l('Sunwoo Kim · 양자 알고리즘의 기초　|　이상적 모형의 계산값. 표시한 횟수는 난수로 생성한 모의 관측값이다.~Sunwoo Kim · Foundations of Quantum Algorithms　|　Ideal model. Counts are simulated draws, not hardware data.');
+ switch(k){
+ case 'counts':title('광자 검출 횟수~Photon counts','반복 횟수를 늘리면 1이 나온 비율은 얼마나 흔들릴까?~How much does the fraction of ones fluctuate as the trial count increases?');choose('n','시행 횟수~Trials',['100','1,000','100,000']);break;
+ case 'mzi':title('경로를 합칠 때와 따로 읽을 때~Recombine or read the paths','먼저 2 V에서 두 번째 분할기를 빼 보자. 전압만 바꾸면 무엇이 남을까?~Remove the second splitter at 2 V. Which quantities still respond to voltage?');choose('mix','두 번째 분할기~Second splitter',['없음~Removed','있음~Present'],1);slider('v','아래쪽 전압~Lower arm',0,6,.1,2,'V');break;
+ case 'junction':title('조지프슨 접합의 순초전류~Net Josephson current','왼쪽과 오른쪽의 위상에 같은 각도를 더하고 전류를 비교한다.~Increase both phase settings by the same angle and compare the current.');slider('x','왼쪽 위상~Left phase',0,360,15,90,'°');slider('y','오른쪽 위상~Right phase',0,360,15,0,'°');break;
+ case 'rabi':title('마이크로파를 끄는 시점~When to stop driving','처음 상태는 |0⟩이다. 지정한 시간까지 공명 구동한 뒤 40 ns까지 기다린다. 이완은 무시한다.~Begin in |0⟩. Drive resonantly for the selected time, then wait until 40 ns. Neglect relaxation.');slider('t','구동 시간~Drive duration',0,40,1,10,'ns');break;
+ case 'dark':title('형광이 없다는 기록~A record of no fluorescence','처음 두 성분은 반반이다. 측정광을 켜면 밝은 이온은 한 칸당 평균 한 개를 방출한다. 모든 광자를 검출한다.~Start with equal populations. A bright ion under the probe emits one photon per unit on average. Every photon is detected.');choose('m','관측 조건~Record',['측정광 꺼짐~Probe off','무방출~No emission','첫 광자 1.2칸~First photon at 1.2'],1);slider('t','경과 시간~Time',0,6,.1,1.2,'칸~units');break;
+ case 'pulse':title('회전각과 진폭의 부호~Rotation and amplitude signs','첫 반전은 4 μs다. 8 μs와 16 μs에서 진폭과 확률을 각각 비교한다.~The first inversion takes 4 μs. Compare amplitudes and probabilities at 8 and 16 μs.');choose('i','이온 준비~Prepare ion',['|0⟩','|1⟩']);slider('t','펄스 길이~Pulse duration',0,16,.5,2,'μs');break;
+ case 'address':title('원자 다섯 개 중 한 자리 선택~Addressing one of five atoms','매번 00000에서 시작한다. 선택광은 5번의 공명만 f에서 f′로 옮긴다.~Start in 00000. Local light shifts only site 5 from f to f′.');choose('s','5번 선택광~Local light',['끔~Off','켬~On'],1);choose('f','전체 구동~Global drive',['f','f′'],1);break;
+ case 'gates':title('한 큐비트의 진폭~Single-qubit amplitudes','입력을 고정하고 X, Z, H가 두 진폭에 가하는 변화를 비교한다.~Hold the input fixed and compare how X, Z and H act on the amplitudes.');choose('i','입력~Input',['|0⟩','|1⟩','|+⟩','|−⟩'],2);choose('g','게이트~Gate',['X','Z','H'],2);break;
+ case 'cz':title('CZ가 만든 상대위상~Relative phase from CZ','입력은 |00⟩이다. 두 H 뒤에 CZ를 붙이고, 이어서 B에 H를 가한다. 마지막에만 측정한다.~Start in |00⟩. Compare two H gates, the addition of CZ, and a final H on B. Measure only at the end.');choose('m','회로~Circuit',['H 두 개~Two H gates','CZ 추가~Add CZ','B에 H까지~Also H on B','H와 CNOT~H and CNOT'],1);break;
+ case 'interf':title('두 번째 CNOT과 간섭~The second CNOT and interference','00에서 A에 위상 φ의 R을 준 뒤 CNOT을 한 번 또는 두 번 적용한다. 끝에 A에 기준 R을 가한다.~From 00 apply R with phase φ on A, then one or two CNOTs. Finish with the reference R on A.');choose('c','CNOT',['한 번~Once','두 번~Twice'],1);slider('d','첫 위상 φ~First phase φ',0,180,15,0,'°');break;
+ case 'mid':title('중간 측정의 효과~Effect of an intermediate measurement','00 → R(A) → CNOT → R(A) → [B 측정 여부] → R(B) → AB 판독~00 → R(A) → CNOT → R(A) → [optional B readout] → R(B) → read AB');choose('m','중간 판독~Read B',['생략~Skip','측정 후 기록 폐기~Read and discard']);break;
+ case 'feed':title('측정값으로 펄스 선택~Choosing the pulse from B','00 → R(A) → CNOT → R(A) → B 판독 → A 추가 조작 → A 판독. 각도는 실수 진폭 평면 기준이다.~00 → R(A) → CNOT → R(A) → read B → control A → read A. Angles refer to the real-amplitude plane.');choose('m','마지막 조작~Last operation',['생략~Skip','고정 R~Fixed R','조건부 R~Adaptive R'],1);break;
+ case 'order':title('순서와 역연산~Order and inverse','H는 A에만 적용한다. 두 CNOT의 제어는 모두 A다. 마지막에만 측정한다.~H acts only on A. A controls every CNOT. Read out only at the end.');choose('i','입력~Input',['00','10']);choose('o','처음 두 단계~First pair',['H → CNOT','CNOT → H']);choose('e','뒤에 추가~Append',['없음~None','같은 순서~Same order','역순~Reverse order']);break;
+ case 'final':title('두 CNOT 사이의 조작~Between the CNOTs','10으로 시작한다. ③ 직전과 직후에 어떤 항의 부호가 바뀌는지 확인한다.~Start in 10. Track which term changes sign at step ③.');choose('z','③ 가운데~Middle gate',['생략~None','Z (B)','CZ'],1);break;
+ }
+ draw()
+}
+const H=([a,b,c,d])=>[a+c,b+d,a-c,b-d].map(x=>r*x),HB=([a,b,c,d])=>[a+b,a-b,c+d,c-d].map(x=>r*x);
+const C=([a,b,c,d])=>[a,b,d,c], CZ=([a,b,c,d])=>[a,b,c,-d],ZB=([a,b,c,d])=>[a,-b,c,-d];
+function draw(){
+ const s=state;let fig='',msg='',seq='',legend='',v=[],p=[],labels=['0','1'],special=false;
+ switch(k){
+ case 'counts':fig='split';p=[.5,.5];labels=['D0','D1'];msg=l('매번 새 광자 한 개 · D1의 평균 횟수 ~One new photon per trial · Mean D1 count ')+[50,500,50000][s.n].toLocaleString();break;
+ case 'mzi':{fig=s.mix?'mzi':'direct';let d=s.v*30;msg='φ = '+d.toFixed(0)+'°';const one=s.mix?Math.sin(d*Math.PI/360)**2:.5;p=[1-one,one];labels=['D0','D1'];seq=s.mix?'P(D1) = sin²(φ/2)':'P(D0) = P(D1) = 1/2';break}
+ case 'junction':{fig='junction';let delta=s.x-s.y,i=Math.sin(delta*Math.PI/180);seq='I = 100 nA × sin('+delta+'°)';msg='I = '+neat(100*i)+' nA';labels=['−','+'];p=[Math.max(-i,0),Math.max(i,0)];special=true;break}
+ case 'rabi':{fig='rabi';let a=Math.PI*s.t/40;v=[Math.cos(a),Math.sin(a)];seq=vout(v,labels);msg=s.t+l(' ns 구동 + ~ ns of drive + ')+(40-s.t)+l(' ns 대기~ ns of idle time');break}
+ case 'dark':{fig='first';let hit=s.m===2&&s.t>=1.2,pr=hit?1:s.m===0?.5:1/(1+Math.exp(s.t));p=[pr,1-pr];labels=[l('밝음~Bright'),l('어두움~Dark')];seq=hit?l('첫 광자 검출 → 밝음~First photon → bright'):s.m===0?l('측정광 꺼짐~Probe off'):'P(1) = 1 / (1 + exp(−t))';msg=l('기록에 따른 확률~Conditional probabilities');break}
+ case 'pulse':{fig='rotate';const a=Math.PI*s.t/8+s.i*Math.PI/2;v=[Math.cos(a),Math.sin(a)];seq=vout(v,labels);msg='θ = '+45*s.t+'°   ·   θ/2 = '+22.5*s.t+'°';break}
+ case 'address':{fig='address';let record=(s.f?'0000':'1111')+(s.s===s.f?'1':'0');msg='00000 → '+record;labels=[record];p=[1];break}
+ case 'gates':{let [a,b]=[[1,0],[0,1],[r,r],[r,-r]][s.i];v=[[b,a],[a,-b],[(a+b)*r,(a-b)*r]][s.g];msg=vout([a,b],labels)+' → '+vout(v,labels);seq=['(a, b) → (b, a)','(a, b) → (a, −b)','(a, b) → ((a+b)/√2, (a−b)/√2)'][s.g];break}
+ case 'cz':case 'order':case 'final':{
+   let ops=[],start=(k==='final'||s.i)?[0,0,1,0]:[1,0,0,0];labels=b;
+   if(k==='order'){const base=s.o?['C','H']:['H','C'];ops=base.concat(s.e===0?[]:s.e===1?base:base.slice().reverse())}
+   if(k==='cz')ops=[['H','HB'],['H','HB','CZ'],['H','HB','CZ','HB'],['H','C']][s.m];
+   if(k==='final')ops=['H','C',['I','ZB','CZ'][s.z],'C','H'];
+   const operations={C,H,HB,CZ,ZB,I:x=>x},names={H:'H(A)',C:'CNOT',HB:'H(B)',ZB:'Z(B)',CZ:'CZ',I:'—'};
+   seq=vout(start)+' → '+ops.map(op=>names[op]).join(' → ');v=start;
+   let history=ops.map((op,i)=>{v=operations[op](v);return '①②③④⑤'[i]+'  '+vout(v)});msg=history.join('\n');legend=l('계수는 반올림한 진폭이다. 중간 측정은 없다.~Coefficients show rounded amplitudes. No intermediate measurements.');break}
+ case 'interf':{let q=Math.cos(s.d*Math.PI/360)**2;labels=b;p=s.c?[1-q,0,q,0]:[.25,.25,.25,.25];msg='P(A = 1) = '+pct(p[2]+p[3]);seq='00 → R(A, '+s.d+'°) → CNOT '+(s.c?'→ CNOT ':'')+'→ R(A, 0°)';break}
+ case 'mid':seq='00 → R(A) → CNOT → R(A) → '+(s.m?'M(B) → ':'')+'R(B)';labels=b;p=s.m?[.25,.25,.25,.25]:[.5,0,0,.5];msg='P(01) + P(10) = '+pct(p[1]+p[2]);break;
+ case 'feed':{labels=['B0 A0','B0 A1','B1 A0','B1 A1'];p=[[.25,.25,.25,.25],[0,.5,.5,0],[0,.5,0,.5]][s.m];seq=['B = 0 → 45°   ·   B = 1 → 135°','B = 0 → 90°   ·   B = 1 → 180°','B = 0 → 90°   ·   B = 1 → 90°'][s.m];msg='P(A = 1) = '+pct(p[1]+p[3]);break}
+ }
+ const display=$('dynamic');display.replaceChildren();
+ if(k==='mzi'){
+   const phi=s.v*Math.PI/6,rt=Math.SQRT1_2;
+   const tip=(cx,cy,u,v,c)=>{
+     const h=31*Math.hypot(u,v),deg=-Math.atan2(v,u)*180/Math.PI;
+     const back='<circle cx="'+cx+'" cy="'+cy+'" r="31" stroke="#cfdbde" fill="#f7fafb"/>';
+     if(h<1e-6)return back+'<circle cx="'+cx+'" cy="'+cy+'" r="2.5" fill="'+c+'"/>';
+     return back+'<g transform="translate('+cx+' '+cy+') rotate('+deg+')"><path d="M0 0H'+h+'" stroke="'+c+'" stroke-width="2.8"/><path d="M'+h+' 0l-6 -4v8Z" fill="'+c+'"/></g>';
+   };
+   let chart='<svg viewBox="0 0 349 174" style="max-width:460px" aria-hidden="true" text-anchor="middle"><text x="80" y="17">'+l('위쪽~Upper')+'</text><text x="194" y="17">'+l('아래쪽~Lower')+'</text><text x="306" y="17">'+l('합~Sum')+'</text>';
+   for(let row=0;row<2;row++){
+     const y=58+77*row, a=s.mix?(row?[-.5,0]:[0,.5]):(row?[0,0]:[0,rt]);
+     const b=s.mix?(row?[.5*Math.cos(phi),.5*Math.sin(phi)]:[-.5*Math.sin(phi),.5*Math.cos(phi)]):(row?[rt*Math.cos(phi),rt*Math.sin(phi)]:[0,0]);
+     chart+='<text x="17" y="'+(y+5)+'">D'+row+'</text><text x="137" y="'+(y+5)+'">+</text><text x="250" y="'+(y+5)+'">=</text>';
+     chart+=tip(80,y,...a,'#165f9b')+tip(194,y,...b,'#b44a1e')+tip(306,y,a[0]+b[0],a[1]+b[1],'#08796b');
+   }
+   display.innerHTML=chart+'</svg>';
+   legend=s.mix?l('각 줄에서 두 화살표를 더한다. 합의 길이를 제곱하면 해당 검출기의 확률이다. 0 V에서 두 줄의 방향을 비교해 보자.~Add the two arrows in each row, then square the length of the sum. Compare the directions at 0 V.'):l('한 검출기에는 한 경로만 닿는다. 점은 기여가 0이라는 뜻이다. 전압을 바꾸면 방향만 바뀐다.~One path reaches each detector. A dot means zero amplitude. Voltage changes only the direction.');
+ }else if(k==='pulse'||k==='rabi'){
+   fig='';const [a,b]=v,ang=-180*Math.atan2(b,a)/Math.PI;
+   display.innerHTML='<svg viewBox="0 0 340 222" style="max-width:360px" aria-hidden="true">'+
+     '<circle cx="169" cy="111" r="86" fill="#eef6f8" stroke="#99b4bd"/>'+
+     '<path d="M48 111H287M169 9V213" stroke="#678291"/>'+
+     '<g transform="translate(169 111) rotate('+ang+')"><path d="M0 0H80" stroke="#146598" stroke-width="4"/><path d="M86 0L73 -6V6Z" fill="#146598"/></g>'+
+     '<g text-anchor="middle"><text x="311" y="117">|0⟩</text><text x="23" y="117">−|0⟩</text><text x="192" y="16">|1⟩</text><text x="201" y="218">−|1⟩</text></g></svg>';
+   legend=l('화살표의 가로와 세로 성분이 각각 두 진폭이다. 기준 구동의 위상은 고정했다.~Horizontal and vertical components are the two amplitudes. The reference drive phase is fixed.');
+ }else if(k==='dark'){
+   fig='';const hit=s.m===2&&s.t>=1.2;
+   const text=s.m===0?l('측정광 꺼짐~Probe off'):hit?l('1.2칸에서 첫 방출~First emission at 1.2'):l('현재까지 방출 없음~No emission so far');
+   display.innerHTML='<svg viewBox="0 0 340 90" aria-hidden="true"><text x="12" y="22">'+text+'</text><rect x="20" y="35" width="300" height="18" fill="#edf1f2"/><rect x="20" y="35" width="'+50*s.t+'" height="18" fill="'+(s.m?'#95c7df':'#c5cece')+'"/>'+
+     Array.from({length:7},(_,i)=>'<text x="'+(20+50*i)+'" y="76" text-anchor="middle">'+i+'</text>').join('')+
+     (hit?'<path d="M80 31V57" stroke="#b44a1e" stroke-width="2"/><circle cx="80" cy="44" r="5" fill="#b44a1e"/>':'')+'</svg>';
+   msg=l('현재 기록에 따른 상태　~State given this record   ')+vout(p.map(Math.sqrt),['0','1']);
+   legend=l('회색 막대 위에 측정광을 비춘 시간을 파란색으로 표시한다. 첫 방출만 표시한다.~Blue marks probe exposure on the gray time axis. Only the first emission is marked.');
+ }else if(k==='address'){
+   fig='';const g=add('div',display,'','sites');[...labels[0]].forEach((q,i)=>{const cell=add('div',g,'',q==='1'?'on':'off');add('span',cell,(i+1)+'');add('b',cell,q);add('span',cell,i===4&&s.s?'f′':'f')});
+   legend=l('위쪽 숫자는 자리 번호, 원 안은 판독값, 아래는 각 원자의 공명 주파수다.~Each column gives the site number, readout in a circle, and resonant frequency.');
+ }
+ if(v.length)p=v.map(x=>x*x);
+ const norm=p.reduce((a,b)=>a+b,0);
+ prob=special?p:p.map(x=>x/norm);keys=labels;
+ $('fig').parentNode.hidden=!fig;
+ if(fig){$('fig').hidden=false;$('fig').src='fig/'+fig+(en?'-en.svg':'-ko.svg');$('fig').alt=$('title').textContent}
+ $('sequence').textContent=seq;$('note').textContent=msg;$('legend').textContent=legend;
+ $('result').textContent=special?l('방향별 전류 크기~Current magnitude by sign'):l('측정 확률~Readout probabilities');
+ $('bars').replaceChildren();
+ prob.forEach((x,i)=>{let line=add('div',$('bars'));add('span',line,keys[i]);let track=add('div',line,'','track');let bar=add('div',track);bar.style.width=(x*100)+'%';if(special&&i===0)bar.className='neg';add('b',line,special?neat(x*100)+' nA':pct(x))});
+ $('run').hidden=special||k==='dark';
+ $('run').textContent=trials().toLocaleString()+l('회 실행~ trials');
+ show()
+}
+function trials(){return k==='counts'?[100,1000,100000][state.n]:1000}
+function show(){$('sample').textContent=sample?sample.map((n,i)=>keys[i]+'  '+n.toLocaleString()+' ('+pct(n/trials())+')').join('  ·  '):''}
+$('run').onclick=()=>{sample=prob.map(()=>0);for(let i=0;i<trials();i++){let x=Math.random();for(let j=0;j<prob.length;j++){x-=prob[j];if(x<0||j===prob.length-1){sample[j]++;break}}}show()};
+$('lang').onclick=()=>{en=!en;setup()};
+$('close').onclick=()=>{if(window.opener){window.close();return}if(history.length>1){history.back();return}location.href=(location.protocol==='file:'?'../../../index.html':'/courses/quantum-algorithms/')+'?lang='+(en?'en':'ko')};
+setup()
+</script></body></html>
