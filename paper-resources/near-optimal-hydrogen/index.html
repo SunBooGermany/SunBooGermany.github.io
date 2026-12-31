@@ -1,8 +1,19 @@
 ---
 layout: paper-note
 title: "Mapping the near-optimal design space of off-grid green hydrogen systems using reduced linear programs"
-description: "Research code will be available after manuscript acceptance."
+description: "How we used production and storage constraints to map near-optimal hydrogen designs without solving for hourly operation at every step."
 permalink: /paper-resources/near-optimal-hydrogen/
-heading_en: "Near-Optimal Green Hydrogen Design Regions"
-heading_ko: "그린수소 준최적 설계영역"
+heading_en: "Can we identify feasible designs without first computing an operating schedule?"
+heading_ko: "운전계획을 짜지 않고도 운전 가능한 설계를 찾을 수 있을까?"
 ---
+<div data-lang-panel="en" lang="en">
+  <p>“I understand this is the cheapest design. How much more would it cost if we left out a few wind turbines?” I could imagine a resident asking that at a community meeting. In our Jeju case, we could install more solar panels and build fewer turbines with hardly any increase in the cost of hydrogen. What if we took out one more turbine? I wanted to lay out <a href="https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15015172/v1?redirectToLatest=false#page=18" target="_blank" rel="noreferrer">the alternatives</a> so we could see together how far we could go before costs started to climb.</p>
+  <p>To map the near-optimal region, <a href="{{ '/research-log/2026/06/08/oracle-near-optimal-set-approximation/' | relative_url }}" target="_blank" rel="noreferrer">ORACLE</a> picks a point to explore, then finds the closest design that meets the budget and operating constraints. We replaced the mixed-integer program in the first step with a linear program at each outer vertex. Just as I was reviewing our draft, <a href="https://arxiv.org/abs/2610.32759" target="_blank" rel="noreferrer">G-ORACLE</a> appeared on arXiv with the same idea. I was deflated.</p>
+  <p>The second step was a bottleneck for both methods. At each iteration, they had to solve a large-scale operational planning problem. In our model, it was enough to check that the system could meet annual hydrogen demand and that the tank could cover the largest cumulative shortfall. Removing the hourly operating variables left exactly the same feasible designs at each integer turbine count. Keeping several cuts at once also reduced the number of iterations. In the Jeju and Texas cases with turbine count treated as a continuous variable, our method <a href="https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15015172/v1?redirectToLatest=false#page=24" target="_blank" rel="noreferrer">mapped the design region</a> 1,023–5,076 times faster than ORACLE and 625–1,453 times faster than G-ORACLE.</p>
+</div>
+
+<div data-lang-panel="ko" lang="ko" hidden>
+  <p>“이 설계가 제일 싸다는 건 알겠는데요. 풍력 터빈을 몇 기 줄이면 얼마나 더 드나요?” 주민 설명회에서 나올 법한 질문이다. 제주 사례에선 태양광을 더 깔고 터빈을 몇 기 덜 세워도 수소 생산비가 거의 오르지 않았다. 그럼 한 기 더 줄이면? 어디까지 큰 부담 없이 양보할 수 있을지 <a href="https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15015172/v1?redirectToLatest=false#page=18" target="_blank" rel="noreferrer">여러 설계안</a>을 펼쳐 놓고 함께 따져 보고 싶었다.</p>
+  <p><a href="{{ '/research-log/2026/06/08/oracle-near-optimal-set-approximation/' | relative_url }}" target="_blank" rel="noreferrer">ORACLE</a>은 준최적 영역을 그릴 때 탐색 지점을 고른 뒤, 예산과 운전 조건을 만족하는 가장 가까운 설계를 찾는다. 우리는 첫 단계의 혼합정수계획을 꼭짓점별 선형계획으로 바꿨다. 하필 초고를 검토하던 중에 같은 아이디어를 쓴 <a href="https://arxiv.org/abs/2610.32759" target="_blank" rel="noreferrer">G-ORACLE</a>이 arXiv에 올라왔다. 솔직히 허탈했다.</p>
+  <p>두 번째 단계에선 두 방법 모두 매번 대규모 운전계획 문제를 풀어야 했다. 이게 병목이었다. 우리 모형에선 연간 수요만큼 수소를 생산할 수 있고 탱크가 최대 누적 부족량을 감당하면 됐다. 시간별 운전변수를 빼도 터빈 대수별로 가능한 설계는 그대로였다. 한 번에 여러 제약식(컷)을 얻어 반복 횟수도 줄였다. 제주와 텍사스에서 터빈 대수를 연속변수로 두고 <a href="https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15015172/v1?redirectToLatest=false#page=24" target="_blank" rel="noreferrer">설계 영역을 탐색하니</a> ORACLE보다 1,023~5,076배, G-ORACLE보다 625~1,453배 빨랐다.</p>
+</div>
