@@ -1,0 +1,52 @@
+---
+layout: default
+---
+<article class="paper-note">
+  <header class="paper-note-header">
+    <p class="paper-note-topic">
+      <span class="paper-note-number">{{ page.paper_id }}</span>
+      <span data-lang-panel="en">{{ page.topic_en | escape }}</span>
+      <span data-lang-panel="ko" hidden>{{ page.topic_ko | escape }}</span>
+    </p>
+    <h1>
+      <span data-lang-panel="en">{{ page.heading_en | escape }}</span>
+      <span data-lang-panel="ko" hidden>{{ page.heading_ko | escape }}</span>
+    </h1>
+  </header>
+
+  <div class="paper-note-columns">
+    <div class="paper-note-body">
+      {{ content }}
+    </div>
+
+    <aside class="paper-note-details">
+      <h2>
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 12h8M8 16h6"/>
+        </svg>
+        <span data-lang-panel="en">Paper</span>
+        <span data-lang-panel="ko" hidden>논문 원제</span>
+      </h2>
+      <p class="paper-note-citation" lang="en">{{ page.title | escape }}</p>
+      <h2>
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/>
+        </svg>
+        <span data-lang-panel="en">Research code</span>
+        <span data-lang-panel="ko" hidden>연구 코드</span>
+      </h2>
+      <p>
+        <span data-lang-panel="en">The research code will be available here after the paper is accepted for publication.</span>
+        <span data-lang-panel="ko" hidden>논문 게재가 확정되면 이곳에 연구 코드를 공개합니다.</span>
+      </p>
+    </aside>
+  </div>
+
+  <a class="paper-note-back" href="{{ '/paper-resources/' | relative_url }}">
+    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 12H4m7-7-7 7 7 7"/>
+    </svg>
+    <span data-lang-panel="en">All paper resources</span>
+    <span data-lang-panel="ko" hidden>논문 해설·코드 목록으로</span>
+  </a>
+</article>
