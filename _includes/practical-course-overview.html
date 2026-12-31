@@ -20,6 +20,9 @@
   <h2><span data-lang-panel="en">Questions and practice</span><span data-lang-panel="ko" hidden>다루는 질문과 학습 방식</span></h2>
   <p><span data-lang-panel="en">{{ course.question }}</span><span data-lang-panel="ko" hidden>{{ course.question_ko }}</span></p>
   <p><span data-lang-panel="en">{{ course.learning_method }}</span><span data-lang-panel="ko" hidden>{{ course.learning_method_ko }}</span></p>
+  {% if course.learning_outcome and course.learning_outcome_ko %}
+  <p><span data-lang-panel="en">{{ course.learning_outcome }}</span><span data-lang-panel="ko" hidden>{{ course.learning_outcome_ko }}</span></p>
+  {% endif %}
   <h3><span data-lang-panel="en">Before you start</span><span data-lang-panel="ko" hidden>시작에 필요한 지식</span></h3>
   <p><span data-lang-panel="en">{{ course.prerequisites }}</span><span data-lang-panel="ko" hidden>{{ course.prerequisites_ko }}</span></p>
   {% if course.companion_id and companion %}
