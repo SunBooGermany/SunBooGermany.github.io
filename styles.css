@@ -560,30 +560,17 @@ h1 {
   padding-bottom: 28px;
   border-bottom: 1px solid var(--line);
 }
-.paper-note-topic {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  margin-bottom: 12px;
-  color: var(--muted);
-  font-size: 0.9rem;
-  font-weight: 600;
+.paper-note-citation {
+  margin-bottom: 14px;
+  color: var(--green);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.125rem;
+  line-height: 1.5;
+  word-break: normal;
   text-wrap: balance;
 }
-.paper-note-number {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  color: var(--green);
-  font-weight: 800;
-  letter-spacing: 0.05em;
-  white-space: nowrap;
-}
-.paper-note-number::after {
-  content: "";
-  width: 30px;
-  height: 1px;
-  background: currentColor;
+.paper-note-header sub {
+  line-height: 0;
 }
 .paper-note-header h1 {
   max-width: none;
@@ -615,6 +602,10 @@ h1 {
 .paper-note-body p + p {
   margin-top: 1.25em;
 }
+.paper-note-pending {
+  color: var(--muted);
+  font-size: 1rem;
+}
 .paper-note-body a {
   color: var(--green);
   text-decoration: underline;
@@ -638,14 +629,6 @@ h1 {
 }
 .paper-note-details p {
   margin: 0;
-}
-.paper-note-details .paper-note-citation {
-  margin-bottom: 26px;
-  color: #394640;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 1.08rem;
-  line-height: 1.5;
-  word-break: normal;
 }
 .paper-note-back {
   display: inline-flex;
@@ -678,9 +661,7 @@ h1 {
 }
 @media (max-width: 600px) {
   .paper-note-header { padding-bottom: 20px; }
-  .paper-note-topic { font-size: 0.82rem; }
-  .paper-note-topic, .paper-note-number { gap: 8px; }
-  .paper-note-number::after { width: 14px; }
+  .paper-note-citation { font-size: 1rem; }
   .paper-note-columns { margin-top: 22px; }
   .paper-note-body { font-size: 1rem; }
   .paper-note-back { margin-top: 20px; }
