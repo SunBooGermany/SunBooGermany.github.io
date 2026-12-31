@@ -3,16 +3,26 @@
   title_ko: "공정 예측과 최적 의사결정을 위한 서로게이트 모델링"
   subtitle: "From process prediction to optimization and operating decisions"
   subtitle_ko: "공정 예측에서 최적화와 운전 의사결정으로"
-  description: "An eight-week course progressing from validated process predictors to physical consistency, optimization formulations, model structure, and revalidated operating decisions."
-  description_ko: "공정 예측 모델의 학습·검증에서 물리적 일관성, 최적화 정식화와 모델 구조 설계를 거쳐 운전 의사결정과 재검증으로 이어지는 8주 과정입니다."
+  description: "Build a model to predict product concentration without running a full process simulation every time. Use it to find a reactor temperature and residence time that cut costs while meeting product specifications."
+  description_ko: "공정 시뮬레이션을 매번 다시 돌리지 않고도 제품 농도를 예측하는 모델을 만듭니다. 이 모델로 제품 규격을 지키면서 비용을 줄일 수 있는 반응기 온도와 체류 시간을 찾습니다."
   url: "/courses/surrogate-models/"
   syllabus_url: "/courses/surrogate-models/syllabus/"
   level: "Graduate entry"
+  overview_level: "Graduate introduction for chemical engineers"
   level_ko: "화학공학 대학원 입문"
   duration: "8 weeks"
   duration_ko: "8주"
-  availability: "Syllabus and all 8 weeks available"
-  availability_ko: "강의계획서와 전체 8주차 공개"
+  availability: "All weeks available"
+  availability_ko: "전체 공개"
+  question: "Suppose you want to try 100 reactor temperatures and 100 residence times. That gives you 10,000 combinations. At one minute per simulation, running them one at a time would take almost a week. Could you simulate just a fraction of them and predict the product concentration for the rest? You’ll build a surrogate model in Python and test its predictions."
+  question_ko: "반응기 온도 100가지와 체류 시간 100가지를 조합하면 확인할 조건이 1만 가지입니다. 시뮬레이션 한 번에 1분이 걸린다고 해 봅시다. 하나씩 다 계산하려면 거의 일주일이 걸립니다. 일부 조건만 시뮬레이션하고 나머지 조건에서 제품 농도를 예측할 수 있을까요? Python으로 서로게이트 모델을 만들고 예측이 얼마나 정확한지 확인합니다."
+  learning_method: "In the first class, you’re given a reactor temperature and residence time and asked to predict the outlet concentration. Eight weeks later, you can choose those settings yourself and explain why they cost less. In the final lab, you’ll use a surrogate model to narrow down the choices and check them against the original process equations. You’ll find a way to meet product specifications while cutting the hourly cost by about 42%, from $76.80 to $44.18."
+  learning_method_ko: "첫 수업에서는 반응기 온도와 체류 시간이 주어지면 출구 농도를 예측합니다. 8주 뒤에는 여러분이 직접 온도와 체류 시간을 정하고, 왜 그 조건이 더 경제적인지 설명할 수 있습니다. 마지막 실습에서는 서로게이트 모델로 후보를 좁히고 원래 공정식으로 검증합니다. 이렇게 찾아낸 조건에서는 제품 규격을 지키면서 시간당 비용을 76.80달러에서 44.18달러로 약 42% 줄일 수 있습니다."
+  prerequisites: "You’ll need basic Python, differentiation, and linear algebra, including matrix operations. You should also be able to write a material balance for a reactor. No prior coursework in neural networks or mathematical optimization is required. We introduce the concepts through examples as you need them."
+  prerequisites_ko: "Python 기초와 미분, 행렬 연산에 익숙하고 반응기의 물질수지식을 세울 수 있으면 됩니다. 신경망과 수리최적화는 처음 접해도 괜찮습니다. 필요한 개념은 수업에서 예제와 함께 설명합니다."
+  materials_ready: true
+  release_summary: "In Weeks 1–4, predict how concentrations change in a reactor and check material balances. In Weeks 5–8, use your model to select operating conditions, then check product specifications and costs with the original process equations. Each week includes lecture notes and PDFs in English and Korean, plus a Python lab."
+  release_summary_ko: "1~4주차에는 반응기 안에서 각 성분의 농도가 어떻게 변하는지 예측하고 물질수지가 맞는지 확인합니다. 5~8주차에는 예측 모델로 운전 조건을 찾고, 원래 공정식으로 제품 규격과 비용을 다시 확인합니다. 매주 한영 강의노트와 PDF, Python 실습 자료를 제공합니다."
   weeks:
     - number: 1
       title: "Process Prediction and Surrogate Modeling Basics"
@@ -23,6 +33,17 @@
       deliverable_ko: "정상상태 CSTR 예측 문제 정의, 회귀 baseline과 독립 test 평가 보고서."
       url: /courses/surrogate-models/week-01/
       practice_url: /courses/surrogate-models/week-01-practice/
+      reading_url: /courses/surrogate-models/week-01-reading/
+      pdf_en: /assets/courses/surrogate-models/week-01-en.pdf
+      pdf_ko: /assets/courses/surrogate-models/week-01-ko.pdf
+      bundle_url: /assets/courses/surrogate-models/week-01/week01-lab.zip
+      overview:
+        title: "Predicting concentrations at new operating conditions"
+        title_ko: "새로운 운전 조건에서의 농도 예측"
+        topics: "Predict outlet concentration and conversion at different reactor temperatures and residence times. Measure errors on conditions held out of training."
+        topics_ko: "반응기 온도와 체류 시간에 따른 출구 농도와 전환율을 예측하고, 학습에 쓰지 않은 조건에서 오차를 구합니다."
+        deliverable: "A table comparing regression predictions with values from the process equations"
+        deliverable_ko: "공정식으로 계산한 값과 회귀 모델의 예측값을 비교한 표"
     - number: 2
       title: "Learning Multicomponent Steady-State Responses with MLPs"
       title_ko: "MLP로 다성분 정상상태 응답 학습하기"
@@ -32,6 +53,17 @@
       deliverable_ko: "물리 단위로 평가한 정상상태 MLP와 손 계산으로 확인한 gradient 갱신."
       url: /courses/surrogate-models/week-02/
       practice_url: /courses/surrogate-models/week-02-practice/
+      reading_url: /courses/surrogate-models/week-02-reading/
+      pdf_en: /assets/courses/surrogate-models/week-02-en.pdf
+      pdf_ko: /assets/courses/surrogate-models/week-02-ko.pdf
+      bundle_url: /assets/courses/surrogate-models/week-02/week02-labs.zip
+      overview:
+        title: "Predicting three concentrations in consecutive reactions"
+        title_ko: "연속반응과 세 성분의 농도"
+        topics: "Feed A turns into product B, which then turns into byproduct C. Train a neural network to predict all three concentrations and compare the errors for each species."
+        topics_ko: "원료 A가 제품 B로 바뀌고 B가 다시 부산물 C로 변합니다. 신경망으로 세 성분의 농도를 함께 예측하고 각 성분의 오차를 비교합니다."
+        deliverable: "Errors by species and one network weight update worked out by hand"
+        deliverable_ko: "성분별 예측 오차와 신경망 가중치를 한 번 갱신한 손계산"
     - number: 3
       title: "Predicting Dynamic Responses and Rollout"
       title_ko: "동적 응답 예측과 rollout"
@@ -41,6 +73,17 @@
       deliverable_ko: "정해진 미래 입력에 대한 one-step·전체 궤적 오차 비교."
       url: /courses/surrogate-models/week-03/
       practice_url: /courses/surrogate-models/week-03-practice/
+      reading_url: /courses/surrogate-models/week-03-reading/
+      pdf_en: /assets/courses/surrogate-models/week-03-en.pdf
+      pdf_ko: /assets/courses/surrogate-models/week-03-ko.pdf
+      bundle_url: /assets/courses/surrogate-models/week-03/week03-lab.zip
+      overview:
+        title: "Concentration changes after a temperature adjustment"
+        title_ko: "온도를 바꾼 뒤의 농도 변화"
+        topics: "Predict how product concentration changes over the 20 minutes after a temperature adjustment. See what happens to the error as you feed predictions back into the model."
+        topics_ko: "반응기 온도를 바꾼 뒤 20분 동안 제품 농도가 어떻게 변할지 예측합니다. 짧은 구간의 예측을 반복하면 오차가 어떻게 달라지는지 살펴봅니다."
+        deliverable: "A concentration plot and a comparison of one-step and full-trajectory errors"
+        deliverable_ko: "시간에 따른 농도 그래프와 한 단계 예측 오차 및 누적 예측 오차 비교표"
     - number: 4
       title: "Learning with Physical Constraints"
       title_ko: "물리 제약을 반영한 학습"
@@ -50,6 +93,17 @@
       deliverable_ko: "정확도와 물리적 일관성을 구분한 MLP·soft physics·hard 등식 모델 비교."
       url: /courses/surrogate-models/week-04/
       practice_url: /courses/surrogate-models/week-04-practice/
+      reading_url: /courses/surrogate-models/week-04-reading/
+      pdf_en: /assets/courses/surrogate-models/week-04-en.pdf
+      pdf_ko: /assets/courses/surrogate-models/week-04-ko.pdf
+      bundle_url: /assets/courses/surrogate-models/week-04/week04-lab.zip
+      overview:
+        title: "Training neural networks with material balances"
+        title_ko: "물질수지를 반영한 신경망 학습"
+        topics: "Small errors in individual concentrations can still leave the total out of balance. Compare penalizing the imbalance during training with enforcing the correct sum by projection."
+        topics_ko: "각 성분의 예측 오차가 작아도 농도의 합이 맞지 않을 수 있습니다. 학습할 때 농도의 합이 어긋나면 벌점을 주는 방법과 예측값의 합을 직접 맞추는 방법을 비교합니다."
+        deliverable: "A table separating prediction errors by species from errors in their sum"
+        deliverable_ko: "모델별 농도 예측 오차와 농도 합의 오차를 구분한 표"
     - number: 5
       title: "From a Predictor to an Optimization Formulation"
       title_ko: "예측 모델을 최적화 문제에 넣기"
@@ -59,6 +113,17 @@
       deliverable_ko: "고정 신경망의 forward 출력과 대조한 직접 작성한 MILP 표현."
       url: /courses/surrogate-models/week-05/
       practice_url: /courses/surrogate-models/week-05-practice/
+      reading_url: /courses/surrogate-models/week-05-reading/
+      pdf_en: /assets/courses/surrogate-models/week-05-en.pdf
+      pdf_ko: /assets/courses/surrogate-models/week-05-ko.pdf
+      bundle_url: /assets/courses/surrogate-models/week-05/week05-lab.zip
+      overview:
+        title: "Sizing a reactor to meet product specifications"
+        title_ko: "제품 규격을 만족하는 최소 반응기 부피"
+        topics: "How small can the reactor be at a fixed flow rate? Represent a trained network in a mixed-integer linear program to find the shortest residence time that satisfies both product and byproduct limits."
+        topics_ko: "유량이 일정할 때 반응기를 얼마나 작게 만들 수 있을까요? 학습한 신경망을 혼합정수 선형계획 문제에 넣어 제품과 부산물의 농도 기준을 모두 만족하는 체류 시간을 찾습니다."
+        deliverable: "A comparison of network and optimization outputs at identical inputs"
+        deliverable_ko: "신경망 계산값과 최적화 문제의 계산값을 같은 조건에서 비교한 표"
     - number: 6
       title: "Solve Time and Results in Neural-Network Optimization"
       title_ko: "신경망 기반 최적화의 풀이 속도와 결과 해석"
@@ -68,6 +133,17 @@
       deliverable_ko: "같은 고정 신경망의 정식화를 비교하고 bounds·이진변수 수·종료 상태·gap·계산 시간·forward 검사 결과를 정리한 보고서."
       url: /courses/surrogate-models/week-06/
       practice_url: /courses/surrogate-models/week-06-practice/
+      reading_url: /courses/surrogate-models/week-06-reading/
+      pdf_en: /assets/courses/surrogate-models/week-06-en.pdf
+      pdf_ko: /assets/courses/surrogate-models/week-06-ko.pdf
+      bundle_url: /assets/courses/surrogate-models/week-06/week06-lab.zip
+      overview:
+        title: "Solution time and solution quality"
+        title_ko: "최적화 계산 시간과 해의 품질"
+        topics: "Compare solve times for different formulations of the same network. If a run stops early, determine how much room for improvement remains."
+        topics_ko: "같은 신경망을 서로 다른 방식으로 수식화해 풀이 시간을 비교합니다. 계산을 중간에 멈춰도 비용을 얼마나 더 줄일 여지가 있는지 확인합니다."
+        deliverable: "Solve times, optimality gaps and termination reasons for each formulation"
+        deliverable_ko: "수식화 방법별 계산 시간과 최적성 격차, 종료 사유를 정리한 표"
     - number: 7
       title: "Designing Model Structure for Optimization"
       title_ko: "최적화 활용을 위한 모델 구조 설계"
@@ -77,6 +153,17 @@
       deliverable_ko: "알려진 convex 예제의 ICNN·유효한 LP와 적용 조건 목록."
       url: /courses/surrogate-models/week-07/
       practice_url: /courses/surrogate-models/week-07-practice/
+      reading_url: /courses/surrogate-models/week-07-reading/
+      pdf_en: /assets/courses/surrogate-models/week-07-en.pdf
+      pdf_ko: /assets/courses/surrogate-models/week-07-ko.pdf
+      bundle_url: /assets/courses/surrogate-models/week-07/week07-lab.zip
+      overview:
+        title: "Designing a model for optimization"
+        title_ko: "운전 조건을 찾기 쉬운 모델 구조"
+        topics: "Build a network that preserves the convex shape of a heating cost curve. Check when a linear program can find the least expensive heating load."
+        topics_ko: "가열 부하에 따른 비용 곡선이 볼록할 때 그 모양을 유지하는 신경망을 만듭니다. 어떤 조건에서 선형계획법으로 비용이 가장 낮은 부하를 찾을 수 있는지 확인합니다."
+        deliverable: "A convex cost model and the conditions for using a linear program"
+        deliverable_ko: "볼록성을 유지하는 비용 모델과 선형계획법을 적용할 수 있는 조건"
     - number: 8
       title: "Selecting and Revalidating Operating Conditions"
       title_ko: "운전 조건 선택과 공정 모델 재검증"
@@ -86,6 +173,17 @@
       deliverable_ko: "오차·제약 위반·의사결정 품질·계산 부담을 구분한 재현 가능한 예측–최적화 보고서."
       url: /courses/surrogate-models/week-08/
       practice_url: /courses/surrogate-models/week-08-practice/
+      reading_url: /courses/surrogate-models/week-08-reading/
+      pdf_en: /assets/courses/surrogate-models/week-08-en.pdf
+      pdf_ko: /assets/courses/surrogate-models/week-08-ko.pdf
+      bundle_url: /assets/courses/surrogate-models/week-08/week08-lab.zip
+      overview:
+        title: "Choosing operating conditions and checking product specifications"
+        title_ko: "운전 조건 선택과 제품 규격 재검증"
+        topics: "Check the lowest-cost prediction against the original process equations. Trace the cause of a missed specification and compare costs among the candidates that pass."
+        topics_ko: "비용이 가장 낮다고 예측한 조건을 원래 공정식으로 검증합니다. 제품 규격을 벗어난 이유를 추적하고, 규격을 통과한 후보끼리 비용을 비교합니다."
+        deliverable: "A report comparing concentrations and costs and explaining your choice"
+        deliverable_ko: "후보별 제품 농도와 비용, 최종 선택의 근거를 담은 보고서"
 
 - id: "practical-algorithms"
   title: "Practical Data Structures and Algorithms"

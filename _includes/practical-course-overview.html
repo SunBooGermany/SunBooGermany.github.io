@@ -6,7 +6,7 @@
 <section class="log-hero course-hero">
   <h1><span data-lang-panel="en">{{ course.title }}</span><span data-lang-panel="ko" hidden>{{ course.title_ko }}</span></h1>
   <p><span data-lang-panel="en">{{ course.description }}</span><span data-lang-panel="ko" hidden>{{ course.description_ko }}</span></p>
-  <div class="note-meta"><span data-lang-panel="en">{{ course.level }} · {{ course.duration }}</span><span data-lang-panel="ko" hidden>{{ course.level_ko }} · {{ course.duration_ko }}</span></div>
+  <div class="note-meta"><span data-lang-panel="en">{{ course.overview_level | default: course.level }} · {{ course.duration }}</span><span data-lang-panel="ko" hidden>{{ course.level_ko }} · {{ course.duration_ko }}</span></div>
   <div class="course-actions">
     <a class="button primary" href="{{ course.syllabus_url | relative_url }}"><span data-lang-panel="en">{{ weeks_en }}-week syllabus</span><span data-lang-panel="ko" hidden>{{ week_count }}주 강의계획서</span></a>
     <a class="button secondary" href="{{ '/courses/' | relative_url }}"><span data-lang-panel="en">All courses</span><span data-lang-panel="ko" hidden>전체 강의</span></a>
@@ -26,8 +26,9 @@
   <p><span data-lang-panel="en">This course and <a href="{{ companion.url | relative_url }}">{{ companion.title }}</a> can be taken independently. Choose SQL first for table-based analysis, or algorithms first for Python data processing.</span><span data-lang-panel="ko" hidden>이 과목과 <a href="{{ companion.url | relative_url }}">{{ companion.title_ko }}</a>은 독립적으로 수강할 수 있습니다. 표 데이터 분석이 급하다면 SQL부터, Python 데이터 처리가 필요하다면 알고리즘부터 시작합니다.</span></p>
   {% endif %}
 </section>
-<section class="course-weeks" id="weeks" aria-labelledby="weekly-plan">
-  <h2 id="weekly-plan"><span data-lang-panel="en">{{ weeks_en }}-week plan</span><span data-lang-panel="ko" hidden>{{ week_count }}주 학습 계획</span></h2>
+{% assign plan_id = page.weekly_heading_id | default: "weekly-plan" %}
+<section class="course-weeks" id="weeks" aria-labelledby="{{ plan_id }}">
+  <h2 id="{{ plan_id }}"><span data-lang-panel="en">{{ weeks_en }}-week plan</span><span data-lang-panel="ko" hidden>{{ week_count }}주 학습 계획</span></h2>
   {% if course.materials_ready and course.id == 'practical-algorithms' %}
   <p><span data-lang-panel="en">{{ course.release_summary }} Use the <a href="{{ '/courses/practical-algorithms/reference/' | relative_url }}">Week 1 reference sheets</a> and <a href="{{ '/courses/practical-algorithms/instructor/' | relative_url }}">instructor guide</a> alongside the exercises.</span><span data-lang-panel="ko" hidden>{{ course.release_summary_ko }} <a href="{{ '/courses/practical-algorithms/reference/' | relative_url }}">1주차 참고표</a>와 <a href="{{ '/courses/practical-algorithms/instructor/' | relative_url }}">교사용 진행안</a>을 실습과 함께 사용합니다.</span></p>
   {% elsif course.materials_ready %}
@@ -37,12 +38,13 @@
   {% endif %}
   <div class="course-week-list">
   {% for week in course.weeks %}
+    {% assign details = week.overview | default: week %}
     <article class="course-week{% if week.url %} is-available{% endif %}">
       <div class="course-week-number"><span data-lang-panel="en">Week {{ week.number }}</span><span data-lang-panel="ko" hidden>{{ week.number }}주차</span></div>
       <div>
-        <h3>{% if week.url %}<a href="{{ week.url | relative_url }}">{% endif %}<span data-lang-panel="en">{{ week.title }}</span><span data-lang-panel="ko" hidden>{{ week.title_ko }}</span>{% if week.url %}</a>{% endif %}</h3>
-        <p><span data-lang-panel="en">{{ week.topics }}</span><span data-lang-panel="ko" hidden>{{ week.topics_ko }}</span></p>
-        <p><span data-lang-panel="en">Output: {{ week.deliverable }}</span><span data-lang-panel="ko" hidden>결과물: {{ week.deliverable_ko }}</span></p>
+        <h3>{% if week.url %}<a href="{{ week.url | relative_url }}">{% endif %}<span data-lang-panel="en">{{ details.title }}</span><span data-lang-panel="ko" hidden>{{ details.title_ko }}</span>{% if week.url %}</a>{% endif %}</h3>
+        <p><span data-lang-panel="en">{{ details.topics }}</span><span data-lang-panel="ko" hidden>{{ details.topics_ko }}</span></p>
+        <p><span data-lang-panel="en">{% if week.overview %}<b>Output</b> ·{% else %}Output:{% endif %} {{ details.deliverable }}</span><span data-lang-panel="ko" hidden>{% if week.overview %}<b>결과물</b> ·{% else %}결과물:{% endif %} {{ details.deliverable_ko }}</span></p>
         {% if week.problems %}
         <ul>{% for problem in week.problems %}<li><a href="{{ problem.url }}">LeetCode {{ problem.title }}</a></li>{% endfor %}</ul>
         {% endif %}

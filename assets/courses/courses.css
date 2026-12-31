@@ -12,6 +12,8 @@
 .course-actions-stacked .button { justify-content: flex-start; text-align: left; }
 .course-summary { margin: 32px 0 48px; }
 .course-summary p:last-child { margin-bottom: 0; }
+.surrogate-overview .course-hero h1 { text-wrap: balance; }
+.surrogate-overview .course-summary [data-lang-panel="ko"] { word-break: keep-all; overflow-wrap: anywhere; }
 .course-weeks > h2 { margin-bottom: 24px; font-size: 30px; }
 .course-week-list { display: grid; gap: 14px; }
 .course-week { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 20px; padding: 24px; border: 1px solid var(--line); border-radius: 8px; background: white; }

@@ -1,38 +1,15 @@
 ---
 layout: default
 title: "Surrogate Modeling for Process Prediction and Optimal Decision-Making"
-description: "An eight-week graduate-entry course by Sunwoo Kim: process surrogates, physics-informed learning, and optimization embedding."
+description: "Build a model to predict product concentration without running a full process simulation every time. Use it to find a reactor temperature and residence time that cut costs while meeting product specifications."
+korean_metadata:
+  title: "공정 예측과 최적 의사결정을 위한 서로게이트 모델링"
+  description: "공정 시뮬레이션을 매번 다시 돌리지 않고도 제품 농도를 예측하는 모델을 만듭니다. 이 모델로 제품 규격을 지키면서 비용을 줄일 수 있는 반응기 온도와 체류 시간을 찾습니다."
+course_id: surrogate-models
 permalink: /courses/surrogate-models/
+weekly_heading_id: weekly-materials
 ---
-{% assign course = site.data.courses | where: 'id', 'surrogate-models' | first %}
-<section class="log-hero course-hero">
-  <h1><span data-lang-panel="en">{{ course.title }}</span><span data-lang-panel="ko" hidden>{{ course.title_ko }}</span></h1>
-  <p><span data-lang-panel="en">{{ course.subtitle }}. Build and validate process predictors first, then study physical consistency, optimization formulations, and model structure before selecting operating conditions.</span><span data-lang-panel="ko" hidden>{{ course.subtitle_ko }}. 공정 예측 모델을 먼저 학습·검증하고, 물리적 일관성·최적화 정식화·모델 구조를 배운 뒤 운전 조건을 선택합니다.</span></p>
-  <div class="note-meta"><span data-lang-panel="en">Designed by Sunwoo Kim · Graduate entry · 8-week self-paced course</span><span data-lang-panel="ko" hidden>Sunwoo Kim 설계 · 화학공학 대학원 입문 · 8주 자율 학습 과정</span></div>
-  <div class="course-actions course-actions-stacked">
-    <a class="button primary" href="{{ course.syllabus_url | relative_url }}"><span data-lang-panel="en">Syllabus and reading list</span><span data-lang-panel="ko" hidden>Syllabus와 읽기자료</span></a>
-    {% for week in course.weeks %}{% if week.url %}
-    <a class="button secondary" href="{{ week.url | relative_url }}"><span data-lang-panel="en">Week {{ week.number }}: {{ week.title }}</span><span data-lang-panel="ko" hidden>{{ week.number }}주차: {{ week.title_ko }}</span></a>
-    {% endif %}{% endfor %}
-  </div>
-</section>
-<section class="course-summary">
-  <h2><span data-lang-panel="en">What this course asks</span><span data-lang-panel="ko" hidden>이 과목에서 다루는 질문</span></h2>
-  <p><span data-lang-panel="en">How do we build a reliable process predictor, and what must change before using it to select operating conditions? The course progresses through prediction, physical consistency, optimization formulations and model structure, and reference-checked decisions.</span><span data-lang-panel="ko" hidden>공정 응답을 예측하는 모델은 어떻게 만들며, 운전 조건을 선택하는 데 쓰려면 무엇이 더 필요할까요? 예측, 물리적 일관성, 최적화 정식화와 모델 구조, 기준 모델로 재검증한 의사결정을 순서대로 공부합니다.</span></p>
-</section>
-<section class="course-weeks" aria-labelledby="weekly-materials">
-  <h2 id="weekly-materials"><span data-lang-panel="en">Weekly materials</span><span data-lang-panel="ko" hidden>주차별 학습자료</span></h2>
-  <div class="course-week-list">
-  {% for week in course.weeks %}
-    <article class="course-week{% if week.url %} is-available{% endif %}">
-      <div class="course-week-number"><span data-lang-panel="en">Week {{ week.number }}</span><span data-lang-panel="ko" hidden>{{ week.number }}주차</span></div>
-      <div>
-        <h3>{% if week.url %}<a href="{{ week.url | relative_url }}">{% endif %}<span data-lang-panel="en">{{ week.title }}</span><span data-lang-panel="ko" hidden>{{ week.title_ko }}</span>{% if week.url %}</a>{% endif %}</h3>
-        <p><span data-lang-panel="en">{{ week.topics }}</span><span data-lang-panel="ko" hidden>{{ week.topics_ko }}</span></p>
-        {% if week.url %}<a class="course-status" href="{{ week.url | relative_url }}"><span data-lang-panel="en">Available: notes, PDFs, notebook, and Python lab →</span><span data-lang-panel="ko" hidden>공개: 강의 노트·PDF·notebook·Python 실습 →</span></a>{% else %}<span class="course-status planned"><span data-lang-panel="en">Planned · materials in preparation</span><span data-lang-panel="ko" hidden>강의 계획 · 자료 준비 중</span></span>{% endif %}
-        {% if week.practice_url %}<p><a href="{{ week.practice_url | relative_url }}"><span data-lang-panel="en">Guided lab: calculations, implementation, and interpretation →</span><span data-lang-panel="ko" hidden>실습: 중간 계산·구현·결과 해석 →</span></a></p>{% endif %}
-      </div>
-    </article>
-  {% endfor %}
-  </div>
-</section>
+
+<div class="surrogate-overview">
+  {% include practical-course-overview.html %}
+</div>
