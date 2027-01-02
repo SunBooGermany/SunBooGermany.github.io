@@ -104,7 +104,9 @@ Suppose monthly sales are <math xmlns="http://www.w3.org/1998/Math/MathML" displ
 <div style="padding:.28em 0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><munder><mo>∑</mo><mrow><mi>j</mi><mo>,</mo><mi>t</mi></mrow></munder><munder><mo>min</mo><mi>k</mi></munder><msubsup><mi>L</mi><mrow><mi>j</mi><mi>t</mi></mrow><mi>k</mi></msubsup><mo>≤</mo><munder><mo>min</mo><mi>k</mi></munder><munder><mo>∑</mo><mrow><mi>j</mi><mo>,</mo><mi>t</mi></mrow></munder><msubsup><mi>L</mi><mrow><mi>j</mi><mi>t</mi></mrow><mi>k</mi></msubsup></mrow></math></div>
 </div>
 
-More cuts enlarge the master but can reduce the number of NLP solves. In the deterministic case with 38 processes and logit demand, Table 6 reports a drop from 1,571 to 15 NLP solves and from 15,341 to 6.57 seconds of computation time.
+One NLP solve gives sales volumes for every month. Each month’s revenue and slope at that volume give one cut. The right side of the inequality adds the two months first, then takes the smaller total. The left side **takes the smaller bound for each month first, then adds them.** With the same two NLP solves, the bound drops from $45 to the actual revenue of $40.
+
+More cuts make the master larger. But if the profit bound for a contract cannot beat the profit of an existing feasible plan, we can rule out that contract without solving its NLP. In the deterministic case with 38 processes and logit demand, Table 6 reports a drop from 1,571 to 15 NLP solves and from 15,341 to 6.57 seconds.
 
 ## Reference
 
@@ -184,7 +186,9 @@ Calfa, B. A., & Grossmann, I. E. (2015). Optimal procurement contract selection 
 <div style="padding:.28em 0"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><munder><mo>∑</mo><mrow><mi>j</mi><mo>,</mo><mi>t</mi></mrow></munder><munder><mo>min</mo><mi>k</mi></munder><msubsup><mi>L</mi><mrow><mi>j</mi><mi>t</mi></mrow><mi>k</mi></msubsup><mo>≤</mo><munder><mo>min</mo><mi>k</mi></munder><munder><mo>∑</mo><mrow><mi>j</mi><mo>,</mo><mi>t</mi></mrow></munder><msubsup><mi>L</mi><mrow><mi>j</mi><mi>t</mi></mrow><mi>k</mi></msubsup></mrow></math></div>
 </div>
 
-컷을 나누면 마스터 문제는 커지지만 NLP를 푸는 횟수는 줄어들 수 있다. 논문 표 6에서 공정이 38개인 결정론적 문제에 로짓 수요모형을 썼을 때 NLP 풀이 횟수는 1,571회에서 15회로, 계산 시간은 15,341초에서 6.57초로 줄었다.
+NLP를 한 번 풀면 모든 달의 판매량이 나온다. 각 달의 매출과 기울기로 컷을 하나씩 만들 수 있다. 위 부등식의 오른쪽은 두 달치를 먼저 더한 뒤 작은 합을 고른다. 왼쪽은 **달마다 더 작은 값을 골라 더한다.** 같은 두 번의 NLP 풀이로 매출 상한이 45달러에서 실제 매출인 40달러까지 내려간다.
+
+컷이 늘면 마스터 문제는 커진다. 대신 어떤 계약의 이익 상한이 이미 찾은 계획의 이익을 넘지 못하면 그 계약은 NLP를 풀지 않고도 제외할 수 있다. 논문 표 6의 결정론적 로짓 모형(공정 38개)에서는 NLP 풀이 횟수가 1,571회에서 15회로, 계산 시간이 15,341초에서 6.57초로 줄었다.
 
 ## 출처
 
